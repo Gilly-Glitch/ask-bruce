@@ -1,0 +1,33 @@
+name: Update racecards
+on:
+  schedule:
+    - cron: '30 6 * * *'
+    - cron: '0 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch today's racecards
+        env:
+          RACING_API_USER: ${{ secrets.RACING_API_USER }}
+          RACING_API_PASS: ${{ secrets.RACING_API_PASS }}
+        run: |
+          set -e
+          curl -fsS -u "$RACING_API_USER:$RACING_API_PASS" \
+            "https://api.theracingapi.com/v1/racecards/free?day=today" -o raw.json
+          jq '{fetchedAt: (now|todate), date: .racecards[0].date,
+               races: [.racecards[] | {course, date, off_time, off_dt, race_name, region,
+                       status: .race_status,
+                       runners: [.runners[] | {number, horse}]}]}' raw.json > racecards.json
+          rm raw.json
+      - name: Save changes
+        run: |
+          git config user.name "ask-bruce-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add racecards.json
+          git diff --cached --quiet || (git commit -m "Update racecards" && git push)
+
