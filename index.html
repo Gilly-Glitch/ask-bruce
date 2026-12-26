@@ -38,7 +38,7 @@ button.primary{background:var(--green);color:var(--green-ink);border-color:var(-
 .group h3{margin:16px 0 6px;font-size:1rem}
 .pick{display:block;width:100%;text-align:left;margin-top:6px;padding:10px 12px;border-left:6px solid var(--line)}
 .pick[aria-pressed="true"]{background:var(--tint);border-left-color:var(--silk);border-color:var(--green)}
-.pick b{display:block}.pick small{color:var(--muted)}
+.pick b{display:block}.pick small{color:var(--muted);display:block}
 .badge{float:right;font-size:.8rem;background:var(--silk);color:#14201a;border-radius:4px;padding:1px 6px;margin-left:8px}
 .legs{display:flex;flex-wrap:wrap;gap:6px}
 .legs button[aria-pressed="true"]{background:var(--green);color:var(--green-ink);border-color:var(--green)}
@@ -82,6 +82,7 @@ footer{margin-top:24px;font-size:.85rem;color:var(--muted)}
 <section>
  <h2>2. Today’s racecards</h2>
  <p class="hint" id="feed">Loading today’s racecards…</p>
+ <div class="legs" id="days" role="group" aria-label="Which day" style="margin-bottom:10px"><button data-d="today" aria-pressed="true">Today</button><button data-d="tomorrow" aria-pressed="false">Tomorrow</button></div>
  <details id="paste"><summary>Or paste your own racecard</summary>
  <p class="hint">One runner per line: <b>time course, horse, odds</b>. Odds can be 5/2, evens or 3.5. A pasted card is used instead of today’s racecards.</p>
  <textarea id="card" spellcheck="false" placeholder="14:30 Ascot, Chloe’s Dream, 5/2"></textarea></details>
@@ -185,14 +186,44 @@ function parseCard(txt){
 }
 
 let feed=null,feedOk=false;
+let day='today';
+function dayRaces(){return day==='today'?feed.races:((feed.tomorrow&&feed.tomorrow.races)||[])}
 function upcoming(){
  const now=Date.now(),out=[];let k=0;
- feed.races.forEach(r=>{
-  if(r.status==='result'||Date.parse(r.off_dt)<=now)return;
-  r.runners.forEach(h=>out.push({id:'f'+(k++),race:r.off_time+' '+r.course,horse:h.horse,odds:'',dec:null}));
+ dayRaces().forEach(r=>{
+  if(day==='today'&&(r.status==='result'||Date.parse(r.off_dt)<=now))return;
+  const d=[r.distance_f?parseFloat(r.distance_f)+'f':'',r.going,r.surface].filter(Boolean).join(' · ');
+  r.runners.forEach(h=>out.push({id:(day==='today'?'f':'t')+(k++),race:(day==='tomorrow'?'Tomorrow ':'')+r.off_time+' '+r.course,horse:h.horse,odds:'',dec:null,rname:r.race_name,det:d,jockey:h.jockey,trainer:h.trainer,form:h.form,last:h.last_run,ofr:h.ofr}));
  });
  return out;
 }
+function showFeed(){
+ const j=feed;
+ if(day==='tomorrow'){
+  const tm=j.tomorrow;
+  $('feed').textContent=tm&&tm.races&&tm.races.length?'Tomorrow’s cards ('+tm.date+'): '+tm.races.length+' races, '+upcoming().length+' runners. Declarations can change, so check again on the day.':'Tomorrow’s racecards aren’t available yet.';
+  return;
+ }
+ const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+ const t=new Date(j.fetchedAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
+ showFeed();
+}
+function detail(r){
+ let h='';
+ if(r.rname)h+='<small>'+esc(r.rname)+(r.det?' · '+esc(r.det):'')+'</small>';
+ const p=[];if(r.jockey)p.push('Jockey '+r.jockey);if(r.trainer)p.push('trainer '+r.trainer);
+ if(p.length)h+='<small>'+esc(p.join(', '))+'</small>';
+ const q=[];if(r.form)q.push('Form '+r.form);
+ if(r.last)q.push('last ran '+r.last+(+r.last===1?' day':' days')+' ago');
+ if(r.ofr&&r.ofr!=='-')q.push('rated '+r.ofr);
+ if(q.length)h+='<small>'+esc(q.join(' · '))+'</small>';
+ return h;
+}
+$('days').onclick=e=>{
+ const d=e.target.dataset.d;if(!d)return;
+ day=d;document.querySelectorAll('#days button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===d));
+ if(feedOk){showFeed();if(!$('matchSec').hidden&&!$('card').value.trim())run(false)}
+};
 fetch('racecards.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
  feed=j;feedOk=true;
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
@@ -220,7 +251,7 @@ function drawMatches(){
  $('matches').innerHTML=names.map(n=>{
   const found=runners.map(r=>({r,m:match(r.horse,n)})).filter(x=>x.m).sort((a,b)=>a.m.r-b.m.r);
   if(found.length)any=true;
-  return `<div class="group"><h3>${esc(n)}</h3>`+(found.length?found.map(({r,m})=>`<button class="pick" data-id="${r.id}" aria-pressed="${picks.includes(r.id)}"><span class="badge">${m.t}</span><b>${esc(r.horse)}</b><small>${esc(r.race||'Race not given')} · ${esc(r.odds||'no odds')}</small></button>`).join(''):`<p class="hint">No runner on this card matches ${esc(n)}.</p>`)+'</div>';
+  return `<div class="group"><h3>${esc(n)}</h3>`+(found.length?found.map(({r,m})=>`<button class="pick" data-id="${r.id}" aria-pressed="${picks.includes(r.id)}"><span class="badge">${m.t}</span><b>${esc(r.horse)}</b><small>${esc(r.race||'Race not given')} · ${esc(r.odds||'no odds')}</small>${detail(r)}</button>`).join(''):`<p class="hint">No runner on this card matches ${esc(n)}.</p>`)+'</div>';
  }).join('');
  if(!any)$('msg').textContent='No namesakes on this card. Try more names or another racecard.';
 }
