@@ -18,16 +18,19 @@ jobs:
           RACING_API_PASS: ${{ secrets.RACING_API_PASS }}
         run: |
           set -e
-          curl -fsS -u "$RACING_API_USER:$RACING_API_PASS" \
-            "https://api.theracingapi.com/v1/racecards/free?day=today" -o raw.json
+          CODE1=$(curl -sS -o raw.json -w '%{http_code}' -u "$RACING_API_USER:$RACING_API_PASS" \
+            "https://api.theracingapi.com/v1/racecards/free?day=today")
           sleep 2
-          curl -fsS -u "$RACING_API_USER:$RACING_API_PASS" \
-            "https://api.theracingapi.com/v1/racecards/free?day=tomorrow" -o raw2.json \
-            || echo '{"racecards":[]}' > raw2.json
+          CODE2=$(curl -sS -o raw2.json -w '%{http_code}' -u "$RACING_API_USER:$RACING_API_PASS" \
+            "https://api.theracingapi.com/v1/racecards/free?day=tomorrow" || echo 000)
+          [ "$CODE2" = "200" ] || echo '{"racecards":[]}' > raw2.json
+          echo "TODAY: HTTP $CODE1, $(jq '.racecards|length' raw.json) races"
+          echo "TOMORROW: HTTP $CODE2, $(jq '.racecards|length' raw2.json) races"
+          [ "$CODE1" = "200" ]
           jq -n --slurpfile t raw.json --slurpfile n raw2.json '
             def tr: (.racecards // []) | map({course, date, off_time, off_dt, race_name, region,
               status: .race_status, distance_f, going, surface, race_class, field_size,
-              runners: [.runners[] | {number, horse, jockey, trainer, form, last_run, age, ofr, draw}]});
+              runners: [(.runners // [])[] | {number, horse, jockey, trainer, form, last_run, age, ofr, draw}]});
             {fetchedAt: (now|todate),
              date: $t[0].racecards[0].date,
              races: ($t[0]|tr),
