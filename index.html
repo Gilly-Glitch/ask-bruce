@@ -87,7 +87,8 @@ footer{margin-top:24px;font-size:.85rem;color:var(--muted)}
  <textarea id="card" spellcheck="false" placeholder="14:30 Ascot, Chloe’s Dream, 5/2"></textarea></details>
  <label for="src">Where are your odds from, and when?</label>
  <input id="src" placeholder="e.g. Bookmaker name, 19 Dec 12:05">
- <div class="actions"><button class="primary" id="find">Find namesakes</button><button id="sample">Try an example</button></div>
+ <div class="actions"><button class="primary" id="find">Find namesakes</button><button id="sample">Try an example</button><button id="saveDef">Save as my default</button><button id="clearDef" hidden>Clear default</button></div>
+ <p class="note" id="defNote"></p>
  <p class="warn" id="msg" role="status"></p>
 </section>
 
@@ -197,10 +198,12 @@ fetch('racecards.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.js
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
  const t=new Date(j.fetchedAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
  $('feed').textContent=(j.date===today?'':'These racecards are from '+j.date+', not today. ')+j.races.length+' races loaded, '+upcoming().length+' runners still to run. Updated at '+t+'. No odds are included, so type your prices in step 4.';
+
+ if(def&&def.names&&def.names.length&&!$('card').value.trim())run(false);
 }).catch(()=>{$('feed').textContent='Today’s racecards aren’t available yet. Paste a racecard below instead.';$('paste').open=true});
 
 $('sample').onclick=()=>{$('card').value=SAMPLE;if(!names.length){names=['Chloe','Josh'];drawChips()}};
-$('find').onclick=()=>{
+function run(scroll){
  addNames();
  const msg=$('msg');msg.textContent='';
  if(!names.length){msg.textContent='Add at least one name first.';return}
@@ -208,8 +211,9 @@ $('find').onclick=()=>{
  if(!runners.length){msg.textContent=feedOk?'No upcoming races left on today’s card. You can paste a racecard instead.':'No racecards loaded. Paste a racecard above. Bruce won’t invent runners or prices.';return}
  picks=picks.filter(id=>runners.some(r=>r.id===id));
  drawMatches();$('matchSec').hidden=false;$('accSec').hidden=false;drawAcc();
- $('matchSec').scrollIntoView({behavior:'smooth'});
-};
+ if(scroll)$('matchSec').scrollIntoView({behavior:'smooth'});
+}
+$('find').onclick=()=>run(true);
 
 function drawMatches(){
  let any=false;
@@ -265,6 +269,22 @@ function calc(){
  $('rRet').textContent=f(stake*comb);$('rProf').textContent=f(stake*comb-stake);
 }
 $('src').oninput=calc;
+const KEY='bruceDefault';
+function showDef(){
+ const d=def;$('clearDef').hidden=!d;
+ $('defNote').textContent=d?'Default saved on this phone: '+d.names.join(', ')+' · '+LEGNAMES[d.legsN]+' · £'+d.stake:'';
+}
+let def=null;
+try{def=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(def&&Array.isArray(def.names)&&def.names.length){names=def.names;legsN=+def.legsN>=2&&+def.legsN<=6?+def.legsN:3;$('stake').value=def.stake||'10';drawChips()}else def=null;
+$('saveDef').onclick=()=>{
+ addNames();
+ if(!names.length){$('msg').textContent='Add at least one name first.';return}
+ const d={names:names.slice(),stake:$('stake').value||'10',legsN};
+ try{localStorage.setItem(KEY,JSON.stringify(d));def=d;$('msg').textContent='';showDef()}catch(e){$('msg').textContent='Your browser wouldn’t save the default. Private browsing can block this.'}
+};
+$('clearDef').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}def=null;showDef()};
+showDef();
 drawAcc();
 </script>
 </body>
