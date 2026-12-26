@@ -1,51 +1,271 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101a2b"><meta name="description" content="Ask Bruce — name-inspired horse racing picks and accumulator builder.">
-<title>Ask Bruce — Find your namesake</title>
+<meta charset="utf-8">
+<title>Ask Bruce</title>
+<meta name="claude:search" content="Ask Bruce is a horse-racing namesake finder. You enter names, paste a racecard, and it highlights runners whose names match, then calculates double to six-fold accumulator odds, return and profit from a stake. Mobile-friendly, 18+ only, no live data.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#121e31;--panel2:#18263d;--line:#293a54;--muted:#9aabc2;--text:#f3f6fb;--gold:#e9bd68;--green:#75d6ad;--red:#f08d8d}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -15%,#263a59 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-.wrap{max-width:1080px;margin:auto;padding:28px 22px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:38px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:21px;letter-spacing:-.5px}.mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#f0cb7b,#bd8a3c);display:grid;place-items:center;color:#152033;font-size:22px}.tag{color:var(--muted);font-size:12px;border:1px solid var(--line);padding:6px 10px;border-radius:30px}
-.hero{max-width:740px;margin-bottom:28px}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.04;letter-spacing:-2px;margin:10px 0 14px}.hero p{color:var(--muted);font-size:16px;max-width:620px;margin:0}
-.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(270px,.75fr);gap:18px}.panel{background:linear-gradient(160deg,rgba(24,38,61,.96),rgba(17,29,47,.96));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 45px #0002}.panel h2{font-size:17px;margin:0 0 5px}.sub{font-size:13px;color:var(--muted);margin:0 0 18px}.fieldlabel{display:block;font-size:12px;color:#c7d3e4;font-weight:700;margin:16px 0 7px}input,textarea,select{width:100%;background:#0c1728;color:var(--text);border:1px solid #344761;border-radius:11px;padding:12px 13px;font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #e9bd681c}textarea{min-height:145px;resize:vertical;font:12px/1.55 ui-monospace,SFMono-Regular,monospace}.row{display:flex;gap:10px}.row>*{flex:1;min-width:0}.btn{border:0;border-radius:11px;padding:12px 16px;background:var(--gold);color:#172033;font-weight:800;font-size:14px;cursor:pointer}.btn.secondary{background:#253650;color:#e8eef7;border:1px solid #3a4e6a}.btn:disabled{opacity:.45;cursor:not-allowed}.btnrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:17px}.hint{font-size:11px;color:var(--muted);margin-top:8px}.divider{height:1px;background:var(--line);margin:19px 0}.stat{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #293a544f;font-size:13px}.stat span:first-child{color:var(--muted)}.notice{padding:12px 14px;background:#30291c;border:1px solid #69542c;border-radius:12px;color:#f3dba9;font-size:12px;margin-top:16px}.results{margin-top:20px}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed #40516a;border-radius:14px;font-size:13px}.pick{border:1px solid var(--line);border-radius:14px;padding:15px;margin-top:10px;background:#0e192a}.pickhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.horse{font-weight:800;font-size:16px}.race{font-size:12px;color:var(--muted)}.odds{color:var(--gold);font-weight:800;white-space:nowrap}.why{font-size:12px;color:#c1ccdc;margin-top:8px}.pill{display:inline-block;border:1px solid #3a526c;border-radius:30px;padding:3px 8px;font-size:10px;color:#b9c9dc;margin:8px 5px 0 0}.foot{color:#8192aa;font-size:11px;text-align:center;margin-top:30px}.tabs{display:flex;gap:8px;margin-bottom:14px}.tabs button{background:transparent;border:1px solid var(--line);border-radius:9px;padding:8px 11px;color:var(--muted);cursor:pointer;font-size:12px}.tabs button.active{color:var(--gold);border-color:#9a7945;background:#e9bd6810}
-@media(max-width:760px){.wrap{padding:18px 14px 50px}.grid{grid-template-columns:1fr}.top{margin-bottom:28px}.tag{font-size:10px}.panel{padding:18px}.hero h1{letter-spacing:-1.5px}.row{flex-direction:column;gap:0}}
-.agegate{position:fixed;inset:0;background:#07101eeF;z-index:10;display:grid;place-items:center;padding:20px}.agecard{max-width:420px;background:#15243a;border:1px solid #40536e;border-radius:20px;padding:26px;box-shadow:0 20px 70px #0009}.agecard h2{margin:0 0 8px}.agecard p{color:#b7c5d8;font-size:13px}.agecheck{display:flex;gap:10px;align-items:center;margin:18px 0;font-size:13px}.agecheck input{width:auto;accent-color:#e9bd68}
+:root{--bg:#f5f7f3;--surface:#fff;--ink:#14201a;--muted:#5a6b62;--line:#d5ddd6;--green:#0f3d2e;--green-ink:#fff;--silk:#f2c230;--red:#b3261e;--tint:#e8f0ea;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1511;--surface:#16211b;--ink:#eaf1ec;--muted:#9bb0a4;--line:#2b3b32;--green:#2f7a5c;--green-ink:#fff;--tint:#1d2c24;--red:#ff8a80;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1511;--surface:#16211b;--ink:#eaf1ec;--muted:#9bb0a4;--line:#2b3b32;--green:#2f7a5c;--green-ink:#fff;--tint:#1d2c24;--red:#ff8a80;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:640px;margin:0 auto;padding:0 16px 48px}
+header{padding:28px 0 12px}
+h1{font-size:2.6rem;line-height:1;margin:0;font-weight:800;letter-spacing:-.03em}
+h1 span{background:var(--silk);color:#14201a;padding:0 .2em;border-radius:4px}
+.tag{color:var(--muted);margin:8px 0 0}
+section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:16px}
+h2{font-size:1.15rem;margin:0 0 4px;font-weight:600}
+.hint{color:var(--muted);font-size:.9rem;margin:0 0 12px}
+label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+textarea{min-height:130px;font-size:.92rem}
+summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}
+:focus-visible{outline:3px solid var(--silk);outline-offset:2px}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:10px 14px;min-height:44px}
+button.primary{background:var(--green);color:var(--green-ink);border-color:var(--green);font-weight:600}
+.row{display:flex;gap:8px}.row input{flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{background:var(--tint);border-radius:99px;padding:4px 6px 4px 12px;display:inline-flex;align-items:center;gap:4px}
+.chip button{min-height:28px;padding:0 8px;border:0;background:transparent;font-size:1.1rem;line-height:1}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.group h3{margin:16px 0 6px;font-size:1rem}
+.pick{display:block;width:100%;text-align:left;margin-top:6px;padding:10px 12px;border-left:6px solid var(--line)}
+.pick[aria-pressed="true"]{background:var(--tint);border-left-color:var(--silk);border-color:var(--green)}
+.pick b{display:block}.pick small{color:var(--muted)}
+.badge{float:right;font-size:.8rem;background:var(--silk);color:#14201a;border-radius:4px;padding:1px 6px;margin-left:8px}
+.legs{display:flex;flex-wrap:wrap;gap:6px}
+.legs button[aria-pressed="true"]{background:var(--green);color:var(--green-ink);border-color:var(--green)}
+.leg{display:grid;grid-template-columns:1fr 96px;gap:8px;align-items:center;margin-top:8px}
+.result{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;text-align:center}
+.result div{background:var(--tint);border-radius:8px;padding:10px 4px}
+.result strong{display:block;font-size:1.25rem}.result span{font-size:.8rem;color:var(--muted)}
+.warn{color:var(--red);font-size:.9rem;margin:8px 0 0}
+.note{color:var(--muted);font-size:.85rem;margin-top:12px}
+footer{margin-top:24px;font-size:.85rem;color:var(--muted)}
+#gate{position:fixed;inset:0;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;padding:24px;z-index:9}
+#gate div{max-width:380px}
+#gate h2{font-size:2rem;font-weight:800;margin-bottom:8px}
+#gate button{margin:8px 8px 0 0}
+[hidden]{display:none!important}
 </style>
 </head>
-<body><div class="agegate" id="agegate"><div class="agecard"><div class="eyebrow">Before you continue</div><h2>Are you 18 or over?</h2><p>Ask Bruce is an informational horse-racing tool. It does not take bets. Gambling involves risk and is not suitable for everyone.</p><label class="agecheck"><input type="checkbox" id="ageconfirm"> I confirm that I am aged 18 or over.</label><button class="btn" id="ageenter" disabled>Continue to Ask Bruce</button></div></div><main class="wrap">
-<header class="top"><div class="brand"><div class="mark">♞</div><span>ASK BRUCE</span></div><div class="tag">HORSE RACING · NAME-INSPIRED PICKS</div></header>
-<section class="hero"><div class="eyebrow">A different way to pick your runners</div><h1>Got a name in mind?<br><span style="color:var(--gold)">Let’s find its horse.</span></h1><p>Tell Bruce the names that matter. Add a racecard and available prices, and Bruce will find matching runners and help build your accumulator — with the reasoning out in the open.</p></section>
-<div class="grid">
-<section class="panel"><h2>1. Who are we looking for?</h2><p class="sub">Enter one or more names. Separate them with commas.</p>
-<label class="fieldlabel" for="names">Namesakes</label><input id="names" placeholder="e.g. Chloe, Josh" value="">
-<div class="row"><div><label class="fieldlabel" for="fold">Accumulator type</label><select id="fold"><option value="2">Double</option><option value="3" selected>Treble</option><option value="4">Four-fold</option><option value="5">Five-fold</option><option value="6">Six-fold</option></select></div><div><label class="fieldlabel" for="stake">Stake (£)</label><input id="stake" type="number" min="0.01" step="0.01" value="5"></div></div>
-<div class="divider"></div><h2>2. Add today’s racecard</h2><p class="sub">Paste runners and odds from a source you can access. No live feed is connected yet, so Bruce will never pretend these are live prices.</p>
-<label class="fieldlabel" for="racecard">Racecard data</label><textarea id="racecard" placeholder="One runner per line, comma-separated:
-Horse name, Race, Decimal odds, Form (optional)
-Chloe's Dream, 14:10 York, 4.5, 1-2-1
-Joshua Tree, 14:40 York, 3.2, 2-1-3
-Example only — replace with today's actual runners."></textarea>
-<div class="hint">Format: Horse name, Race/time, decimal odds, recent form (optional). Use only runners confirmed for today's races.</div>
-<div class="btnrow"><button class="btn" id="analyse">Find my namesakes</button><button class="btn secondary" id="clear">Clear</button></div>
-<div id="results" class="results"><div class="empty">Your matching runners will appear here once you add names and racecard data.</div></div>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gt">
+ <div>
+  <h2 id="gt">Are you 18 or over?</h2>
+  <p>Ask Bruce is for adults only. Betting can lose you your whole stake, so only play with money you can afford to lose.</p>
+  <button class="primary" id="yes">I’m 18 or over</button><button id="no">I’m under 18</button>
+  <p id="underage" hidden>Sorry, Ask Bruce is only for people aged 18 or over.</p>
+ </div>
+</div>
+
+<main>
+<header>
+ <h1>Ask <span>Bruce</span></h1>
+ <p class="tag">Find the horse behind the name.</p>
+</header>
+
+<section>
+ <h2>1. Enter names</h2>
+ <p class="hint">Add one or more names, like Chloe or Josh. They’re used for inspiration only.</p>
+ <div class="row"><input id="nameIn" placeholder="Type a name" autocomplete="off" enterkeyhint="done"><button class="primary" id="addName">Add</button></div>
+ <div class="chips" id="chips"></div>
 </section>
-<aside class="panel"><h2>Your accumulator</h2><p class="sub">A transparent calculation based on the odds you provide.</p>
-<div class="stat"><span>Selected legs</span><strong id="legs">0</strong></div><div class="stat"><span>Combined decimal odds</span><strong id="combined">—</strong></div><div class="stat"><span>Potential return</span><strong id="return">—</strong></div><div class="stat"><span>Potential profit</span><strong id="profit">—</strong></div>
-<div class="divider"></div><h2>How Bruce chooses</h2><p class="sub">The first version matches names in the runners you supply. It does not yet have a verified live racing feed or independent form analysis.</p>
-<div class="stat"><span>Name match</span><strong>Exact / contained</strong></div><div class="stat"><span>Odds source</span><strong>User supplied</strong></div><div class="stat"><span>Form assessment</span><strong>Not yet connected</strong></div>
-<div class="notice"><strong>18+ only.</strong> Betting involves risk and you can lose your entire stake. No selection is guaranteed. Set a limit, never chase losses, and only bet what you can afford to lose.</div>
-</aside></div>
-<footer class="foot">ASK BRUCE · Early build · No bookmaker affiliation · No live odds feed connected</footer>
+
+<section>
+ <h2>2. Today’s racecards</h2>
+ <p class="hint" id="feed">Loading today’s racecards…</p>
+ <details id="paste"><summary>Or paste your own racecard</summary>
+ <p class="hint">One runner per line: <b>time course, horse, odds</b>. Odds can be 5/2, evens or 3.5. A pasted card is used instead of today’s racecards.</p>
+ <textarea id="card" spellcheck="false" placeholder="14:30 Ascot, Chloe’s Dream, 5/2"></textarea></details>
+ <label for="src">Where are your odds from, and when?</label>
+ <input id="src" placeholder="e.g. Bookmaker name, 19 Dec 12:05">
+ <div class="actions"><button class="primary" id="find">Find namesakes</button><button id="sample">Try an example</button></div>
+ <p class="warn" id="msg" role="status"></p>
+</section>
+
+<section id="matchSec" hidden>
+ <h2>3. Matches</h2>
+ <p class="hint">Tap a horse to add it to your accumulator. A name match isn’t a prediction.</p>
+ <div id="matches"></div>
+</section>
+
+<section id="accSec" hidden>
+ <h2>4. Build your accumulator</h2>
+ <div class="legs" id="legs" role="group" aria-label="Accumulator type"></div>
+ <p class="hint" id="need" style="margin-top:10px"></p>
+ <div id="sel"></div>
+ <label for="stake">Stake (£)</label>
+ <input id="stake" inputmode="decimal" value="10">
+ <div class="result" aria-live="polite">
+  <div><strong id="rOdds">–</strong><span>Combined odds</span></div>
+  <div><strong id="rRet">–</strong><span>Possible return</span></div>
+  <div><strong id="rProf">–</strong><span>Possible profit</span></div>
+ </div>
+ <p class="note" id="srcNote"></p>
+ <p class="note">Every selection must win for an accumulator to pay out. Figures are illustrations from the odds you entered, and bookmaker rules (such as rule 4 deductions or dead heats) can change real returns.</p>
+</section>
+
+<footer>
+ <p>Ask Bruce is an information and calculation tool. It isn’t a bookmaker and can’t promise a win. Set limits, never chase losses, and get free support at BeGambleAware.org.</p>
+</footer>
 </main>
+
 <script>
-const $=id=>document.getElementById(id);let selected=[];
-function parseRows(){return $('racecard').value.split(/\r?\n/).map((line,i)=>{const p=line.split(',').map(x=>x.trim());if(p.length<3||!p[0]||!p[2])return null;const odds=Number(p[2]);if(!Number.isFinite(odds)||odds<=1)return null;return {name:p[0],race:p[1]||'Race not specified',odds,form:p[3]||''}}).filter(Boolean)}
-function match(name,horse){const a=name.toLocaleLowerCase().replace(/[^a-z0-9]/g,'');const b=horse.toLocaleLowerCase().replace(/[^a-z0-9]/g,'');return a.length>1&&(b.includes(a)||a.includes(b))}
-function render(){const legs=selected.length;const combined=selected.reduce((n,p)=>n*p.odds,1);const stake=Math.max(0,Number($('stake').value)||0);$('legs').textContent=legs;$('combined').textContent=legs?combined.toFixed(2)+'x':'—';$('return').textContent=legs?'£'+(combined*stake).toFixed(2):'—';$('profit').textContent=legs?'£'+(combined*stake-stake).toFixed(2):'—'}
-function analyse(){const names=$('names').value.split(',').map(x=>x.trim()).filter(Boolean);const rows=parseRows();const out=$('results');selected=[];if(!names.length){out.innerHTML='<div class="empty">Enter at least one name to get started.</div>';render();return}if(!rows.length){out.innerHTML='<div class="empty">No valid runners found. Add one runner per line with a horse name, race and decimal odds greater than 1. Example: Chloe’s Dream, 14:10 York, 4.5</div>';render();return}
-let html='';names.forEach(name=>{const hits=rows.filter(r=>match(name,r.name));if(!hits.length){html+='<div class="pick"><div class="horse">'+esc(name)+'</div><div class="why">No matching runner found in the racecard you supplied.</div></div>';return}hits.sort((a,b)=>a.odds-b.odds);const chosen=hits[0];selected.push(chosen);html+='<div class="pick"><div class="pickhead"><div><div class="horse">'+esc(chosen.name)+'</div><div class="race">'+esc(chosen.race)+'</div></div><div class="odds">'+chosen.odds.toFixed(2)+'</div></div><div class="why">Matched to “'+esc(name)+'” because the name appears in the horse’s name. '+(chosen.form?'Form supplied: '+esc(chosen.form)+'. ':'')+'This is a name match, not a judgement that the horse is likely to win.</div><span class="pill">NAME MATCH</span><span class="pill">ODDS USER-SUPPLIED</span></div>';if(hits.length>1)html+='<div class="hint">'+hits.length+' matching runners found; showing the shortest-priced match for this name.</div>'});out.innerHTML=html;render()}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('ageconfirm').addEventListener('change',()=>{$('ageenter').disabled=!$('ageconfirm').checked});$('ageenter').addEventListener('click',()=>{$('agegate').style.display='none'});$('analyse').addEventListener('click',analyse);$('clear').addEventListener('click',()=>{$('names').value='';$('racecard').value='';$('results').innerHTML='<div class="empty">Your matching runners will appear here once you add names and racecard data.</div>';selected=[];render()});$('stake').addEventListener('input',render);
-</script></body></html>
+const NICK=[['josh','joshua','joss'],['chloe','cloe','khloe'],['will','william','billy','bill','liam'],['tom','thomas','tommy'],['jim','james','jimmy','jamie'],['liz','elizabeth','beth','eliza','lizzie'],['kate','katherine','catherine','katie','kat'],['jack','john','jon','johnny'],['sam','samuel','samantha','sammy'],['ben','benjamin','benny'],['alex','alexander','alexandra','alexis'],['dan','daniel','danny'],['mike','michael','mick','mickey'],['bob','robert','rob','robbie'],['dave','david','davy'],['harry','henry','harold'],['charlie','charles','chas'],['ed','edward','eddie','ted'],['emma','emmy','emily'],['maggie','margaret','meg','peggy'],['sophie','sophia','sofia'],['lucy','lucia'],['ollie','oliver','olly'],['jess','jessica','jessie'],['matt','matthew','matty'],['nick','nicholas','nicky'],['pete','peter','petey'],['joe','joseph','joey']];
+const SAMPLE=`13:50 Ascot, Chloe’s Dream, 5/2
+13:50 Ascot, Iron Duke, 3/1
+14:25 Ascot, Joshua Tree, 7/2
+14:25 Ascot, Sea Of Hope, 9/4
+15:00 Ascot, Josh The Boss, 4/1
+15:35 Ascot, Blue Chloe, 11/4
+16:10 Ascot, Silver Lining, evens`;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let names=[],runners=[],picks=[],legsN=3,oddsOv={};
+
+// age gate
+try{if(sessionStorage.getItem('bruce18')==='1')$('gate').hidden=true}catch(e){}
+$('yes').onclick=()=>{$('gate').hidden=true;try{sessionStorage.setItem('bruce18','1')}catch(e){}};
+$('no').onclick=()=>{$('underage').hidden=false};
+
+// names
+function addNames(){
+ $('nameIn').value.split(/[,&]| and /i).map(s=>s.trim()).filter(Boolean).forEach(n=>{if(!names.some(x=>x.toLowerCase()===n.toLowerCase()))names.push(n)});
+ $('nameIn').value='';drawChips();
+}
+function drawChips(){
+ $('chips').innerHTML=names.map((n,i)=>`<span class="chip">${esc(n)}<button aria-label="Remove ${esc(n)}" data-i="${i}">×</button></span>`).join('');
+}
+$('chips').onclick=e=>{const i=e.target.dataset.i;if(i!==undefined){names.splice(i,1);drawChips()}};
+$('addName').onclick=addNames;
+$('nameIn').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();addNames()}};
+
+// odds
+function parseOdds(t){
+ t=String(t||'').trim().toLowerCase();
+ if(/^(evens?|evs|ev)$/.test(t))return 2;
+ let m=t.match(/^(\d+(?:\.\d+)?)\s*[\/-]\s*(\d+(?:\.\d+)?)$/);
+ if(m&&+m[2]>0)return +m[1]/+m[2]+1;
+ if(/^\d+(\.\d+)?$/.test(t)&&+t>1)return +t;
+ return null;
+}
+// matching
+function lev(a,b){const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[b.length]}
+function match(horse,name){
+ const h=horse.toLowerCase().replace(/[’']s\b/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+ const n=name.toLowerCase().replace(/[^a-z0-9 ]/g,'').trim();
+ if(!n)return null;
+ const toks=h.split(' ');
+ if(h===n)return{t:'Exact name',r:0};
+ if(toks.includes(n))return{t:'Name as a word',r:1};
+ if(n.length>=3&&h.replace(/ /g,'').includes(n))return{t:'Inside the name',r:2};
+ const grp=NICK.find(g=>g.includes(n));
+ if(grp&&toks.some(x=>grp.includes(x)))return{t:'Variation',r:3};
+ if(n.length>=4&&toks.some(x=>x.length>=4&&lev(x,n)<=1))return{t:'Close spelling',r:4};
+ return null;
+}
+function parseCard(txt){
+ return txt.split(/\n/).map(l=>l.trim()).filter(Boolean).map((l,i)=>{
+  const p=l.split(/[,|\t]/).map(s=>s.trim());
+  let race='',horse,odds='';
+  if(p.length>=3){race=p[0];horse=p[1];odds=p[2]}
+  else if(p.length===2){horse=p[0];odds=p[1]}
+  else horse=p[0];
+  return{id:'r'+i,race,horse,odds,dec:parseOdds(odds)};
+ }).filter(r=>r.horse);
+}
+
+let feed=null,feedOk=false;
+function upcoming(){
+ const now=Date.now(),out=[];let k=0;
+ feed.races.forEach(r=>{
+  if(r.status==='result'||Date.parse(r.off_dt)<=now)return;
+  r.runners.forEach(h=>out.push({id:'f'+(k++),race:r.off_time+' '+r.course,horse:h.horse,odds:'',dec:null}));
+ });
+ return out;
+}
+fetch('racecards.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+ feed=j;feedOk=true;
+ const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+ const t=new Date(j.fetchedAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
+ $('feed').textContent=(j.date===today?'':'These racecards are from '+j.date+', not today. ')+j.races.length+' races loaded, '+upcoming().length+' runners still to run. Updated at '+t+'. No odds are included, so type your prices in step 4.';
+}).catch(()=>{$('feed').textContent='Today’s racecards aren’t available yet. Paste a racecard below instead.';$('paste').open=true});
+
+$('sample').onclick=()=>{$('card').value=SAMPLE;if(!names.length){names=['Chloe','Josh'];drawChips()}};
+$('find').onclick=()=>{
+ addNames();
+ const msg=$('msg');msg.textContent='';
+ if(!names.length){msg.textContent='Add at least one name first.';return}
+ runners=$('card').value.trim()?parseCard($('card').value):(feedOk?upcoming():[]);
+ if(!runners.length){msg.textContent=feedOk?'No upcoming races left on today’s card. You can paste a racecard instead.':'No racecards loaded. Paste a racecard above. Bruce won’t invent runners or prices.';return}
+ picks=picks.filter(id=>runners.some(r=>r.id===id));
+ drawMatches();$('matchSec').hidden=false;$('accSec').hidden=false;drawAcc();
+ $('matchSec').scrollIntoView({behavior:'smooth'});
+};
+
+function drawMatches(){
+ let any=false;
+ $('matches').innerHTML=names.map(n=>{
+  const found=runners.map(r=>({r,m:match(r.horse,n)})).filter(x=>x.m).sort((a,b)=>a.m.r-b.m.r);
+  if(found.length)any=true;
+  return `<div class="group"><h3>${esc(n)}</h3>`+(found.length?found.map(({r,m})=>`<button class="pick" data-id="${r.id}" aria-pressed="${picks.includes(r.id)}"><span class="badge">${m.t}</span><b>${esc(r.horse)}</b><small>${esc(r.race||'Race not given')} · ${esc(r.odds||'no odds')}</small></button>`).join(''):`<p class="hint">No runner on this card matches ${esc(n)}.</p>`)+'</div>';
+ }).join('');
+ if(!any)$('msg').textContent='No namesakes on this card. Try more names or another racecard.';
+}
+$('matches').onclick=e=>{
+ const b=e.target.closest('.pick');if(!b)return;
+ const id=b.dataset.id,i=picks.indexOf(id);
+ if(i>-1)picks.splice(i,1);else picks.push(id);
+ document.querySelectorAll(`.pick[data-id="${id}"]`).forEach(x=>x.setAttribute('aria-pressed',picks.includes(id)));
+ drawAcc();
+};
+
+const LEGNAMES={2:'Double',3:'Treble',4:'Four-fold',5:'Five-fold',6:'Six-fold'};
+$('legs').innerHTML=Object.entries(LEGNAMES).map(([n,l])=>`<button data-n="${n}">${l}</button>`).join('');
+$('legs').onclick=e=>{const n=e.target.dataset.n;if(n){legsN=+n;drawAcc()}};
+$('stake').oninput=calc;
+
+function drawAcc(){
+ document.querySelectorAll('#legs button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.n===legsN));
+ const chosen=picks.map(id=>runners.find(r=>r.id===id)).filter(Boolean);
+ const diff=legsN-chosen.length;
+ $('need').textContent=diff>0?`Pick ${diff} more horse${diff>1?'s':''} for a ${LEGNAMES[legsN].toLowerCase()}.`:diff<0?`You’ve picked ${-diff} too many. Tap a horse to remove it.`:`${LEGNAMES[legsN]} ready.`;
+ $('sel').innerHTML=chosen.map(r=>`<div class="leg"><span><b>${esc(r.horse)}</b><br><small>${esc(r.race||'Race not given')}</small></span><input data-id="${r.id}" aria-label="Odds for ${esc(r.horse)}" value="${esc(oddsOv[r.id]??r.odds)}" inputmode="text"></div>`).join('');
+ calc();
+}
+$('sel').oninput=e=>{const id=e.target.dataset.id;if(id){oddsOv[id]=e.target.value;calc()}};
+
+function calc(){
+ const chosen=picks.map(id=>runners.find(r=>r.id===id)).filter(Boolean);
+ const ok=chosen.length===legsN;
+ const decs=chosen.map(r=>parseOdds(oddsOv[r.id]??r.odds));
+ const src=$('src').value.trim();
+ $('srcNote').textContent=src?`Odds entered by you. Source and time: ${src}.`:'Odds entered by you. Add the source and time above so you know how fresh they are.';
+ document.querySelectorAll('#sel .warn').forEach(x=>x.remove());
+ const races=chosen.map(r=>r.race.toLowerCase()).filter(Boolean);
+ const dupe=races.length!==new Set(races).size;
+ if(dupe)$('sel').insertAdjacentHTML('beforeend','<p class="warn">Two picks share a race. Only one horse can win a race, so that accumulator can’t win.</p>');
+ if(!ok||decs.some(d=>d===null)){
+  if(ok)$('sel').insertAdjacentHTML('beforeend','<p class="warn">Check the odds: use 5/2, evens or 3.5.</p>');
+  ['rOdds','rRet','rProf'].forEach(i=>$(i).textContent='–');return;
+ }
+ const stake=parseFloat($('stake').value);
+ const comb=decs.reduce((a,b)=>a*b,1);
+ $('rOdds').textContent=comb.toFixed(2);
+ if(!(stake>0)){$('rRet').textContent=$('rProf').textContent='–';return}
+ const f=v=>'£'+v.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+ $('rRet').textContent=f(stake*comb);$('rProf').textContent=f(stake*comb-stake);
+}
+$('src').oninput=calc;
+drawAcc();
+</script>
+</body>
+</html>
