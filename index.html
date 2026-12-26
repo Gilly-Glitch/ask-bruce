@@ -33,6 +33,7 @@ button.primary{background:var(--green);color:var(--green-ink);border-color:var(-
 .row{display:flex;gap:8px}.row input{flex:1}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .chip{background:var(--tint);border-radius:99px;padding:4px 6px 4px 12px;display:inline-flex;align-items:center;gap:4px}
+.gchip button.gl{min-height:36px;font-weight:600}
 .chip button{min-height:28px;padding:0 8px;border:0;background:transparent;font-size:1.1rem;line-height:1}
 .actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
 .group h3{margin:16px 0 6px;font-size:1rem}
@@ -74,9 +75,14 @@ footer{margin-top:24px;font-size:.85rem;color:var(--muted)}
 
 <section>
  <h2>1. Enter names</h2>
- <p class="hint">Add one or more names, like Chloe or Josh. They’re used for inspiration only.</p>
+ <p class="hint">Type one or more names, separated by spaces or commas, like Chloe Josh. They’re used for inspiration only.</p>
  <div class="row"><input id="nameIn" placeholder="Type a name" autocomplete="off" enterkeyhint="done"><button class="primary" id="addName">Add</button></div>
  <div class="chips" id="chips"></div>
+ <label>Saved groups</label>
+ <div class="chips gchips" id="groups"></div>
+ <div class="row" style="margin-top:10px"><input id="gName" placeholder="Group name, e.g. Family" autocomplete="off"><button id="saveGroup">Save group</button></div>
+ <p class="hint" style="margin:6px 0 0">Add your names above, name the group, then tap Save group. Tap a saved group to search it.</p>
+ <p class="warn" id="gMsg" role="status"></p>
 </section>
 
 <section>
@@ -140,7 +146,7 @@ $('no').onclick=()=>{$('underage').hidden=false};
 
 // names
 function addNames(){
- $('nameIn').value.split(/[,&]| and /i).map(s=>s.trim()).filter(Boolean).forEach(n=>{if(!names.some(x=>x.toLowerCase()===n.toLowerCase()))names.push(n)});
+ $('nameIn').value.split(/[\s,&]+/).map(s=>s.trim()).filter(x=>x&&x.toLowerCase()!=='and').map(x=>x.charAt(0).toUpperCase()+x.slice(1)).forEach(n=>{if(!names.some(x=>x.toLowerCase()===n.toLowerCase()))names.push(n)});
  $('nameIn').value='';drawChips();
 }
 function drawChips(){
@@ -206,7 +212,7 @@ function showFeed(){
  }
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
  const t=new Date(j.fetchedAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
- showFeed();
+ $('feed').textContent=(j.date===today?'':'These racecards are from '+j.date+', not today. ')+j.races.length+' races loaded, '+upcoming().length+' runners still to run. Updated at '+t+'. No odds are included, so type your prices in step 4.';
 }
 function detail(r){
  let h='';
@@ -228,7 +234,7 @@ fetch('racecards.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.js
  feed=j;feedOk=true;
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
  const t=new Date(j.fetchedAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
- $('feed').textContent=(j.date===today?'':'These racecards are from '+j.date+', not today. ')+j.races.length+' races loaded, '+upcoming().length+' runners still to run. Updated at '+t+'. No odds are included, so type your prices in step 4.';
+ showFeed();
 
  if(def&&def.names&&def.names.length&&!$('card').value.trim())run(false);
 }).catch(()=>{$('feed').textContent='Today’s racecards aren’t available yet. Paste a racecard below instead.';$('paste').open=true});
@@ -315,6 +321,36 @@ $('saveDef').onclick=()=>{
  try{localStorage.setItem(KEY,JSON.stringify(d));def=d;$('msg').textContent='';showDef()}catch(e){$('msg').textContent='Your browser wouldn’t save the default. Private browsing can block this.'}
 };
 $('clearDef').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}def=null;showDef()};
+const GK='bruceGroups';
+let groups=[];
+try{groups=JSON.parse(localStorage.getItem(GK))||[]}catch(e){groups=[]}
+if(!Array.isArray(groups))groups=[];
+function persistGroups(){try{localStorage.setItem(GK,JSON.stringify(groups));return true}catch(e){return false}}
+function drawGroups(){
+ $('groups').innerHTML=groups.length?groups.map((g,i)=>`<span class="chip gchip"><button class="gl" data-g="${i}">${esc(g.name)} (${g.names.length})</button><button data-x="${i}" aria-label="Delete ${esc(g.name)}">×</button></span>`).join(''):'<span class="hint" style="margin:0">No groups saved yet.</span>';
+}
+$('groups').onclick=e=>{
+ const x=e.target.dataset.x,g=e.target.dataset.g;
+ $('gMsg').textContent='';
+ if(x!==undefined){const gr=groups[+x];if(gr&&confirm('Delete the group “'+gr.name+'”?')){groups.splice(+x,1);persistGroups();drawGroups()}return}
+ if(g!==undefined){
+  const gr=groups[+g];if(!gr)return;
+  names=gr.names.slice();drawChips();$('gName').value=gr.name;
+  if(feedOk||$('card').value.trim())run(true);else $('gMsg').textContent='Group loaded. Racecards aren’t loaded yet, so paste a racecard to search.';
+ }
+};
+$('saveGroup').onclick=()=>{
+ addNames();
+ const nm=$('gName').value.trim();
+ if(!names.length){$('gMsg').textContent='Add at least one name first.';return}
+ if(!nm){$('gMsg').textContent='Give the group a name first, such as Family.';return}
+ const i=groups.findIndex(g=>g.name.toLowerCase()===nm.toLowerCase());
+ const g={name:nm,names:names.slice()};
+ if(i>-1)groups[i]=g;else groups.push(g);
+ $('gMsg').textContent=persistGroups()?'':'Your browser wouldn’t save the group. Private browsing can block this.';
+ drawGroups();
+};
+drawGroups();
 showDef();
 drawAcc();
 </script>
