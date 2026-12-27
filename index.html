@@ -196,7 +196,15 @@ function parseCard(txt){
 
 let feed=null,feedOk=false;
 let day='today';
-function dayRaces(){return day==='today'?feed.races:((feed.tomorrow&&feed.tomorrow.races)||[])}
+function targetDate(){
+ const t=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
+ if(day==='today')return t;
+ const d=new Date(t+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+1);return d.toISOString().slice(0,10);
+}
+function dayRaces(){
+ const all=(feed.races||[]).concat((feed.tomorrow&&feed.tomorrow.races)||[]),td=targetDate(),seen=new Set();
+ return all.filter(r=>{const k=r.date+r.off_time+r.course;if(r.date!==td||seen.has(k))return false;seen.add(k);return true});
+}
 function upcoming(){
  const now=Date.now(),out=[];let k=0;
  dayRaces().forEach(r=>{
@@ -207,15 +215,10 @@ function upcoming(){
  return out;
 }
 function showFeed(){
- const j=feed;
- if(day==='tomorrow'){
-  const tm=j.tomorrow;
-  $('feed').textContent=tm&&tm.races&&tm.races.length?'Tomorrow’s cards ('+tm.date+'): '+tm.races.length+' races, '+upcoming().length+' runners. Declarations can change, so check again on the day.':'Tomorrow’s racecards aren’t available yet.';
-  return;
- }
- const today=new Date().toLocaleDateString('en-CA',{timeZone:'Europe/London'});
- const t=new Date(j.fetchedAt).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
- $('feed').textContent=(j.date===today?'':'These racecards are from '+j.date+', not today. ')+j.races.length+' races loaded, '+upcoming().length+' runners still to run. Updated at '+t+'. No odds are included, so type your prices in step 4.';
+ const j=feed,td=targetDate(),n=dayRaces().length;
+ const t=new Date(j.fetchedAt).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
+ if(!n){$('feed').textContent='No racecards for '+td+' in the saved data (last updated '+t+'). Try again after the next refresh.';return}
+ $('feed').textContent=(day==='today'?n+' races on today’s card, '+upcoming().length+' runners still to run. ':'Tomorrow’s cards: '+n+' races, '+upcoming().length+' runners. Declarations can change, so check again on the day. ')+'Updated '+t+'. No odds are included, so type your prices in step 4.';
 }
 function detail(r){
  let h='';
