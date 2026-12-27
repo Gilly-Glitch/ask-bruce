@@ -217,7 +217,7 @@ function upcoming(){
 function showFeed(){
  const j=feed,td=targetDate(),n=dayRaces().length;
  const t=new Date(j.fetchedAt).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'});
- if(!n){$('feed').textContent='No racecards for '+td+' in the saved data (last updated '+t+'). Try again after the next refresh.';return}
+ if(!n){$('feed').textContent=day==='tomorrow'?'Tomorrow’s racecards haven’t been published yet and may not appear until later in the day. Last checked '+t+'.':'No racecards for today in the saved data (last updated '+t+'). Try again after the next refresh.';return}
  $('feed').textContent=(day==='today'?n+' races on today’s card, '+upcoming().length+' runners still to run. ':'Tomorrow’s cards: '+n+' races, '+upcoming().length+' runners. Declarations can change, so check again on the day. ')+'Updated '+t+'. No odds are included, so type your prices in step 4.';
 }
 function detail(r){
@@ -251,7 +251,7 @@ function run(scroll){
  const msg=$('msg');msg.textContent='';
  if(!names.length){msg.textContent='Add at least one name first.';return}
  runners=$('card').value.trim()?parseCard($('card').value):(feedOk?upcoming():[]);
- if(!runners.length){msg.textContent=feedOk?'No upcoming races left on today’s card. You can paste a racecard instead.':'No racecards loaded. Paste a racecard above. Bruce won’t invent runners or prices.';return}
+ if(!runners.length){msg.textContent=feedOk?(day==='tomorrow'?'Tomorrow’s racecards aren’t available yet. Check back later, or paste a racecard instead.':'No upcoming races left on today’s card. You can paste a racecard instead.'):'No racecards loaded. Paste a racecard above. Bruce won’t invent runners or prices.';return}
  picks=picks.filter(id=>runners.some(r=>r.id===id));
  drawMatches();$('matchSec').hidden=false;$('accSec').hidden=false;drawAcc();
  if(scroll)$('matchSec').scrollIntoView({behavior:'smooth'});
@@ -361,4 +361,4 @@ showDef();
 drawAcc();
 </script>
 </body>
-</html>
+</html> in
