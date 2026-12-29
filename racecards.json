@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T00:27:20Z",
+  "fetchedAt": "2026-12-29T15:17:13Z",
   "date": "2026-12-29",
   "races": [
     {
@@ -9,12 +9,12 @@
       "off_dt": "2026-12-29T10:51:00+00:00",
       "race_name": "Prix De L'aquitaine",
       "region": "FR",
-      "status": "declared",
+      "status": "result",
       "distance_f": "18.5",
       "going": "Very Soft",
       "surface": "Turf",
       "race_class": "Class 3",
-      "field_size": "8",
+      "field_size": "7",
       "runners": [
         {
           "number": "1",
@@ -30,7 +30,7 @@
         {
           "number": "2",
           "horse": "Springsteel",
-          "jockey": "Jean-Frederic Rambur",
+          "jockey": "Jean-Frederic Rambur(9)",
           "trainer": "Mathieu Pitart",
           "form": "06P462",
           "last_run": "18",
@@ -83,7 +83,7 @@
           "draw": "0"
         },
         {
-          "number": "7",
+          "number": "NR",
           "horse": "Irfan",
           "jockey": "Alessio Pollioni",
           "trainer": "Josef Vana Jr",
@@ -113,7 +113,7 @@
       "off_dt": "2026-12-29T11:23:00+00:00",
       "race_name": "Prix Du Cap Ferrat",
       "region": "FR",
-      "status": "declared",
+      "status": "result",
       "distance_f": "17.0",
       "going": "Very Soft",
       "surface": "Turf",
@@ -145,7 +145,7 @@
         {
           "number": "3",
           "horse": "Fuji Hana",
-          "jockey": "Mr Lucas Gueracague",
+          "jockey": "Mr Lucas Gueracague(7)",
           "trainer": "Yannick Fouin",
           "form": "3057P6",
           "last_run": "11",
@@ -217,12 +217,12 @@
       "off_dt": "2026-12-29T11:55:00+00:00",
       "race_name": "Prix Du Cap Camarat",
       "region": "FR",
-      "status": "declared",
+      "status": "result",
       "distance_f": "17.0",
       "going": "Very Soft",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "10",
+      "field_size": "9",
       "runners": [
         {
           "number": "1",
@@ -302,7 +302,7 @@
           "draw": "0"
         },
         {
-          "number": "8",
+          "number": "NR",
           "horse": "Tajmaly",
           "jockey": "Ludovic Philipperon",
           "trainer": "M Seror",
@@ -343,7 +343,7 @@
       "off_dt": "2026-12-29T12:27:00+00:00",
       "race_name": "Prix Al Capone II",
       "region": "FR",
-      "status": "declared",
+      "status": "result",
       "distance_f": "19.0",
       "going": "Very Soft",
       "surface": "Turf",
@@ -469,12 +469,12 @@
       "off_dt": "2026-12-29T13:12:00+00:00",
       "race_name": "Prix Goodea",
       "region": "FR",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.5",
       "going": "Very Soft",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "14",
+      "field_size": "12",
       "runners": [
         {
           "number": "1",
@@ -565,7 +565,7 @@
           "draw": "0"
         },
         {
-          "number": "9",
+          "number": "NR",
           "horse": "Nexus",
           "jockey": "Mr Jordan Majorcryk(7)",
           "trainer": "Hugo Merienne",
@@ -598,7 +598,7 @@
           "draw": "0"
         },
         {
-          "number": "12",
+          "number": "NR",
           "horse": "Great Time",
           "jockey": "Bastien Marchand(7)",
           "trainer": "M Seror",
@@ -639,7 +639,7 @@
       "off_dt": "2026-12-29T13:47:00+00:00",
       "race_name": "Prix De La Bourgogne",
       "region": "FR",
-      "status": "declared",
+      "status": "result",
       "distance_f": "20.0",
       "going": "Very Soft",
       "surface": "Turf",
@@ -765,7 +765,7 @@
       "off_dt": "2026-12-29T14:22:00+00:00",
       "race_name": "Prix De La Picardie",
       "region": "FR",
-      "status": "declared",
+      "status": "result",
       "distance_f": "20.0",
       "going": "Very Soft",
       "surface": "Turf",
@@ -893,13 +893,13 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "9.5",
-      "going": "",
+      "going": "Standard",
       "surface": "AW",
       "race_class": "",
-      "field_size": "14",
+      "field_size": "12",
       "runners": [
         {
-          "number": "1",
+          "number": "NR",
           "horse": "Edellyo",
           "jockey": "Christopher Grosbois",
           "trainer": "E Libaud",
@@ -943,7 +943,7 @@
           "draw": "11"
         },
         {
-          "number": "5",
+          "number": "NR",
           "horse": "Mitiaro",
           "jockey": "Cesar Belmont",
           "trainer": "M Blancpain",
@@ -1063,7 +1063,7 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "9.5",
-      "going": "",
+      "going": "Standard",
       "surface": "AW",
       "race_class": "",
       "field_size": "15",
@@ -1244,8 +1244,8 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "7.5",
-      "going": "",
-      "surface": "Turf",
+      "going": "Standard",
+      "surface": "AW",
       "race_class": "Class 3",
       "field_size": "12",
       "runners": [
@@ -1392,8 +1392,8 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "7.5",
-      "going": "",
-      "surface": "Turf",
+      "going": "Standard",
+      "surface": "AW",
       "race_class": "Class 4",
       "field_size": "12",
       "runners": [
@@ -1540,8 +1540,8 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "7.5",
-      "going": "",
-      "surface": "Turf",
+      "going": "Standard",
+      "surface": "AW",
       "race_class": "Class 3",
       "field_size": "13",
       "runners": [
@@ -1699,8 +1699,8 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "7.5",
-      "going": "",
-      "surface": "Turf",
+      "going": "Standard",
+      "surface": "AW",
       "race_class": "Class 4",
       "field_size": "12",
       "runners": [
@@ -1847,8 +1847,8 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "17.0",
-      "going": "",
-      "surface": "Turf",
+      "going": "Standard",
+      "surface": "AW",
       "race_class": "Class 4",
       "field_size": "13",
       "runners": [
@@ -2006,8 +2006,8 @@
       "region": "FR",
       "status": "declared",
       "distance_f": "17.0",
-      "going": "",
-      "surface": "Turf",
+      "going": "Standard",
+      "surface": "AW",
       "race_class": "",
       "field_size": "7",
       "runners": [
@@ -2097,7 +2097,7 @@
       "off_dt": "2026-12-29T11:45:00+00:00",
       "race_name": "BetTOM Best Odds Guaranteed Conditional Jockeys' Handicap Hurdle (Go North Sea Pigeon Series Qualifier)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.5",
       "going": "Good",
       "surface": "Turf",
@@ -2212,7 +2212,7 @@
       "off_dt": "2026-12-29T12:20:00+00:00",
       "race_name": "BetTOM Racing Results Fillies' Juvenile Maiden Hurdle (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.5",
       "going": "Good",
       "surface": "Turf",
@@ -2327,12 +2327,12 @@
       "off_dt": "2026-12-29T12:55:00+00:00",
       "race_name": "BetTOM Doncaster Races Novices' Handicap Chase",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "24.0",
       "going": "Good",
       "surface": "Turf",
       "race_class": "Class 5",
-      "field_size": "7",
+      "field_size": "6",
       "runners": [
         {
           "number": "1",
@@ -2357,7 +2357,7 @@
           "draw": "0"
         },
         {
-          "number": "3",
+          "number": "NR",
           "horse": "Grand Teton",
           "jockey": "Nico de Boinville",
           "trainer": "Nicky Henderson",
@@ -2420,7 +2420,7 @@
       "off_dt": "2026-12-29T13:30:00+00:00",
       "race_name": "BetTOM Betting Site UK EBF 'National Hunt' Novices' Hurdle (Qualifier) (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "19.5",
       "going": "Good",
       "surface": "Turf",
@@ -2557,12 +2557,12 @@
       "off_dt": "2026-12-29T14:05:00+00:00",
       "race_name": "BetTOM Yorkshire Silver Vase Mares' Chase (Grade 2) (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "20.5",
       "going": "Good",
       "surface": "Turf",
       "race_class": "Class 1",
-      "field_size": "6",
+      "field_size": "5",
       "runners": [
         {
           "number": "1",
@@ -2609,7 +2609,7 @@
           "draw": "0"
         },
         {
-          "number": "5",
+          "number": "NR",
           "horse": "Trinity Street",
           "jockey": "Stan Sheppard",
           "trainer": "Henry Daly",
@@ -2639,7 +2639,7 @@
       "off_dt": "2026-12-29T14:35:00+00:00",
       "race_name": "Download The BetTOM App Handicap Hurdle",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "19.5",
       "going": "Good",
       "surface": "Turf",
@@ -2737,7 +2737,7 @@
       "going": "Good",
       "surface": "Turf",
       "race_class": "Class 3",
-      "field_size": "6",
+      "field_size": "5",
       "runners": [
         {
           "number": "1",
@@ -2795,7 +2795,7 @@
           "draw": "0"
         },
         {
-          "number": "6",
+          "number": "NR",
           "horse": "Minella Missile",
           "jockey": "Adam Wedge",
           "trainer": "Mrs C. Williams",
@@ -2814,7 +2814,7 @@
       "off_dt": "2026-12-29T12:05:00+00:00",
       "race_name": "Slainte Mhath Novices' Hurdle (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "22.5",
       "going": "Good To Soft",
       "surface": "Turf",
@@ -2907,15 +2907,15 @@
       "off_dt": "2026-12-29T12:37:00+00:00",
       "race_name": "Border Chainsaw & Stihl Maiden Hurdle (Go North Night Nurse Series Qualifier) (Div I) (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.0",
       "going": "Good To Soft",
       "surface": "Turf",
       "race_class": "Class 4",
-      "field_size": "12",
+      "field_size": "11",
       "runners": [
         {
-          "number": "1",
+          "number": "NR",
           "horse": "Bathysseur",
           "jockey": "Patrick Wadge",
           "trainer": "Lucinda Russell & Michael Scudamore",
@@ -3027,7 +3027,7 @@
         {
           "number": "11",
           "horse": "Lady O'Larkin",
-          "jockey": "Paul O'Brien",
+          "jockey": "Patrick Wadge",
           "trainer": "Jackie Stephen",
           "form": "2-8",
           "last_run": "23",
@@ -3055,7 +3055,7 @@
       "off_dt": "2026-12-29T13:10:00+00:00",
       "race_name": "Border Chainsaw & Stihl Maiden Hurdle (Go North Night Nurse Series Qualifier) (Div II) (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.0",
       "going": "Good To Soft",
       "surface": "Turf",
@@ -3192,12 +3192,12 @@
       "off_dt": "2026-12-29T13:45:00+00:00",
       "race_name": "Every Race Live On Racing TV Mares' Handicap Hurdle",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "18.0",
       "going": "Good To Soft",
       "surface": "Turf",
       "race_class": "Class 4",
-      "field_size": "8",
+      "field_size": "7",
       "runners": [
         {
           "number": "1",
@@ -3222,7 +3222,7 @@
           "draw": "0"
         },
         {
-          "number": "3",
+          "number": "NR",
           "horse": "Changemyluck",
           "jockey": "Sean Quinlan",
           "trainer": "Stuart Coltherd",
@@ -3296,7 +3296,7 @@
       "off_dt": "2026-12-29T14:15:00+00:00",
       "race_name": "Chas Novices' Limited Handicap Chase (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "23.5",
       "going": "Good To Soft",
       "surface": "Turf",
@@ -3367,7 +3367,7 @@
       "off_dt": "2026-12-29T14:48:00+00:00",
       "race_name": "Chas Handicap Hurdle",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "22.5",
       "going": "Good To Soft",
       "surface": "Turf",
@@ -3564,7 +3564,7 @@
       "off_dt": "2026-12-29T12:10:00+00:00",
       "race_name": "Coral \"Daily Rewards Shaker\" 'Introductory' Hurdle (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.5",
       "going": "Good To Soft",
       "surface": "Turf",
@@ -3646,7 +3646,7 @@
       "off_dt": "2026-12-29T12:43:00+00:00",
       "race_name": "Play Coral's Free \"Racing-Super-Series\" Mares' Handicap Hurdle",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.5",
       "going": "Good To Soft",
       "surface": "Turf",
@@ -3783,15 +3783,15 @@
       "off_dt": "2026-12-29T13:15:00+00:00",
       "race_name": "Coral Racing Club \"Join For Free\" Handicap Chase (For The Hallowe'En Trophy) (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.5",
       "going": "Good",
       "surface": "Turf",
       "race_class": "Class 3",
-      "field_size": "12",
+      "field_size": "11",
       "runners": [
         {
-          "number": "1",
+          "number": "NR",
           "horse": "Let It Rain",
           "jockey": "Harry Skelton",
           "trainer": "Dan Skelton",
@@ -3931,12 +3931,12 @@
       "off_dt": "2026-12-29T13:50:00+00:00",
       "race_name": "Coral \"Pipped-At-The Post\" Payouts Novices' Limited Handicap Chase (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "22.5",
       "going": "Good",
       "surface": "Turf",
       "race_class": "Class 3",
-      "field_size": "6",
+      "field_size": "5",
       "runners": [
         {
           "number": "1",
@@ -3961,7 +3961,7 @@
           "draw": "0"
         },
         {
-          "number": "3",
+          "number": "NR",
           "horse": "A Pai de Nom",
           "jockey": "Harry Skelton",
           "trainer": "Dan Skelton",
@@ -4013,12 +4013,12 @@
       "off_dt": "2026-12-29T14:22:00+00:00",
       "race_name": "Coral Mandarin Handicap Chase (GBB Race)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "26.0",
       "going": "Good",
       "surface": "Turf",
       "race_class": "Class 2",
-      "field_size": "9",
+      "field_size": "5",
       "runners": [
         {
           "number": "1",
@@ -4065,7 +4065,7 @@
           "draw": "0"
         },
         {
-          "number": "5",
+          "number": "NR",
           "horse": "Diamond Ri",
           "jockey": "Brendan Powell",
           "trainer": "Joe Tizzard",
@@ -4087,7 +4087,7 @@
           "draw": "0"
         },
         {
-          "number": "7",
+          "number": "NR",
           "horse": "Jipcot",
           "jockey": "Kielan Woods",
           "trainer": "Jonjo & A.J. O'Neill",
@@ -4098,7 +4098,7 @@
           "draw": "0"
         },
         {
-          "number": "8",
+          "number": "NR",
           "horse": "Calimystic",
           "jockey": "James Bowen",
           "trainer": "Nicky Henderson",
@@ -4109,7 +4109,7 @@
           "draw": "0"
         },
         {
-          "number": "9",
+          "number": "NR",
           "horse": "Shannon Royale",
           "jockey": "James Best",
           "trainer": "Martin Keighley",
@@ -4133,7 +4133,7 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "race_class": "Class 1",
-      "field_size": "10",
+      "field_size": "9",
       "runners": [
         {
           "number": "1",
@@ -4180,7 +4180,7 @@
           "draw": "0"
         },
         {
-          "number": "5",
+          "number": "NR",
           "horse": "Minella Premier",
           "jockey": "Jonjo O'Neill Jr.",
           "trainer": "Jonjo & A.J. O'Neill",
@@ -4259,7 +4259,7 @@
       "going": "Good To Soft",
       "surface": "Turf",
       "race_class": "Class 3",
-      "field_size": "15",
+      "field_size": "14",
       "runners": [
         {
           "number": "1",
@@ -4295,7 +4295,7 @@
           "draw": "0"
         },
         {
-          "number": "4",
+          "number": "NR",
           "horse": "Misterdoc",
           "jockey": "Harry Skelton",
           "trainer": "Dan Skelton",
@@ -4615,7 +4615,7 @@
       "going": "Standard",
       "surface": "AW",
       "race_class": "Class 5",
-      "field_size": "10",
+      "field_size": "9",
       "runners": [
         {
           "number": "1",
@@ -4640,7 +4640,7 @@
           "draw": "7"
         },
         {
-          "number": "3",
+          "number": "NR",
           "horse": "Iris Olivia",
           "jockey": "Rowan Scott",
           "trainer": "Charlie Clover",
@@ -5124,7 +5124,7 @@
       "going": "Standard",
       "surface": "AW",
       "race_class": "Class 5",
-      "field_size": "8",
+      "field_size": "7",
       "runners": [
         {
           "number": "1",
@@ -5204,7 +5204,7 @@
           "draw": "2"
         },
         {
-          "number": "8",
+          "number": "NR",
           "horse": "Lucky Luna",
           "jockey": "Sean Levey",
           "trainer": "Richard Hannon",
@@ -5223,7 +5223,7 @@
       "off_dt": "2026-12-29T10:40:00+00:00",
       "race_name": "Tiu Keng Leng Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "8.0",
       "going": "Good",
       "surface": "Turf",
@@ -5393,7 +5393,7 @@
       "off_dt": "2026-12-29T11:10:00+00:00",
       "race_name": "Sheung Wan Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "6.0",
       "going": "Good",
       "surface": "Turf",
@@ -5563,7 +5563,7 @@
       "off_dt": "2026-12-29T11:40:00+00:00",
       "race_name": "Po Lam Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "6.0",
       "going": "Good",
       "surface": "Turf",
@@ -5733,7 +5733,7 @@
       "off_dt": "2026-12-29T12:10:00+00:00",
       "race_name": "Shau Kei Wan Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "8.0",
       "going": "Good",
       "surface": "Turf",
@@ -5892,7 +5892,7 @@
       "off_dt": "2026-12-29T12:40:00+00:00",
       "race_name": "North Point Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "5.0",
       "going": "Good",
       "surface": "Turf",
@@ -6062,7 +6062,7 @@
       "off_dt": "2026-12-29T13:10:00+00:00",
       "race_name": "Po Lam Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "6.0",
       "going": "Good",
       "surface": "Turf",
@@ -6232,7 +6232,7 @@
       "off_dt": "2026-12-29T13:45:00+00:00",
       "race_name": "Kennedy Town Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "8.0",
       "going": "Good",
       "surface": "Turf",
@@ -6391,7 +6391,7 @@
       "off_dt": "2026-12-29T14:15:00+00:00",
       "race_name": "Chai Wan Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "6.0",
       "going": "Good",
       "surface": "Turf",
@@ -6561,7 +6561,7 @@
       "off_dt": "2026-12-29T14:50:00+00:00",
       "race_name": "Chai Wan Handicap",
       "region": "HK",
-      "status": "declared",
+      "status": "result",
       "distance_f": "6.0",
       "going": "Good",
       "surface": "Turf",
@@ -6731,12 +6731,12 @@
       "off_dt": "2026-12-29T12:00:00+00:00",
       "race_name": "Irish Stallion Farms EBF Academy Hurdle",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "18.0",
-      "going": "Yielding",
+      "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "20",
+      "field_size": "18",
       "runners": [
         {
           "number": "1",
@@ -6840,7 +6840,7 @@
         {
           "number": "10",
           "horse": "Quatre Saison",
-          "jockey": "Jack Kennedy",
+          "jockey": "Mark Walsh",
           "trainer": "Gordon Elliott",
           "form": "02",
           "last_run": "26",
@@ -6860,7 +6860,7 @@
           "draw": "0"
         },
         {
-          "number": "12",
+          "number": "NR",
           "horse": "Sendtwoout",
           "jockey": "James Smith(3)",
           "trainer": "Ian Patrick Donoghue",
@@ -6893,7 +6893,7 @@
           "draw": "0"
         },
         {
-          "number": "15",
+          "number": "NR",
           "horse": "Cub Fox",
           "jockey": "Conor Stone-Walsh",
           "trainer": "Ian Patrick Donoghue",
@@ -6967,12 +6967,12 @@
       "off_dt": "2026-12-29T12:30:00+00:00",
       "race_name": "Donohue Marquees Maiden Hurdle",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "20.5",
-      "going": "Yielding",
+      "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "12",
+      "field_size": "11",
       "runners": [
         {
           "number": "1",
@@ -6986,7 +6986,7 @@
           "draw": "0"
         },
         {
-          "number": "2",
+          "number": "NR",
           "horse": "Broadway Ted",
           "jockey": "Danny Gilligan",
           "trainer": "Gordon Elliott",
@@ -6999,7 +6999,7 @@
         {
           "number": "3",
           "horse": "Charismatic Kid",
-          "jockey": "Jack Kennedy",
+          "jockey": "Danny Gilligan",
           "trainer": "Gordon Elliott",
           "form": "131-2",
           "last_run": "45",
@@ -7032,7 +7032,7 @@
         {
           "number": "6",
           "horse": "Granite Bay",
-          "jockey": "Aidan Kelly",
+          "jockey": "Peter Smithers(5)",
           "trainer": "Jarlath P Fahey",
           "form": "3",
           "last_run": "23",
@@ -7115,12 +7115,12 @@
       "off_dt": "2026-12-29T13:05:00+00:00",
       "race_name": "SIS Supporting Irish Racing Irish EBF Novice Handicap Hurdle",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "20.5",
-      "going": "Yielding",
+      "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "12",
+      "field_size": "11",
       "runners": [
         {
           "number": "1",
@@ -7147,7 +7147,7 @@
         {
           "number": "3",
           "horse": "Darby O'Gill",
-          "jockey": "Jack Kennedy",
+          "jockey": "Danny Gilligan",
           "trainer": "Gordon Elliott",
           "form": "25-41",
           "last_run": "37",
@@ -7211,7 +7211,7 @@
           "draw": "0"
         },
         {
-          "number": "9",
+          "number": "NR",
           "horse": "Reckless",
           "jockey": "Danny Gilligan",
           "trainer": "Gordon Elliott",
@@ -7263,12 +7263,12 @@
       "off_dt": "2026-12-29T13:37:00+00:00",
       "race_name": "Adare Manor Opportunity Handicap Chase",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "24.5",
       "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "24",
+      "field_size": "22",
       "runners": [
         {
           "number": "NR",
@@ -7315,7 +7315,7 @@
           "draw": "0"
         },
         {
-          "number": "5",
+          "number": "NR",
           "horse": "Prends Garde A Toi",
           "jockey": "Joshua Halford(4)",
           "trainer": "Gordon Elliott",
@@ -7414,7 +7414,7 @@
           "draw": "0"
         },
         {
-          "number": "14",
+          "number": "NR",
           "horse": "Will Do",
           "jockey": "Paddy Cleary(4)",
           "trainer": "Gordon Elliott",
@@ -7554,9 +7554,9 @@
       "off_dt": "2026-12-29T14:10:00+00:00",
       "race_name": "Donohue Marquees Irish EBF Kerrymount Mares Hurdle (Grade 3)",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "20.5",
-      "going": "Yielding",
+      "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "Class 1",
       "field_size": "9",
@@ -7669,9 +7669,9 @@
       "off_dt": "2026-12-29T14:40:00+00:00",
       "race_name": "Ryanair December Hurdle (Grade 1)",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.0",
-      "going": "Yielding",
+      "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "Class 1",
       "field_size": "7",
@@ -7745,7 +7745,7 @@
         {
           "number": "7",
           "horse": "Mange Tout",
-          "jockey": "Jack Kennedy",
+          "jockey": "Mark Walsh",
           "trainer": "Gordon Elliott",
           "form": "1131-2",
           "last_run": "52",
@@ -7764,13 +7764,13 @@
       "region": "IRE",
       "status": "declared",
       "distance_f": "20.5",
-      "going": "Yielding",
+      "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "Class 1",
-      "field_size": "17",
+      "field_size": "16",
       "runners": [
         {
-          "number": "1",
+          "number": "NR",
           "horse": "Maxxum",
           "jockey": "Danny Gilligan",
           "trainer": "Gordon Elliott",
@@ -7783,7 +7783,7 @@
         {
           "number": "2",
           "horse": "Skylight Hustle",
-          "jockey": "Jack Kennedy",
+          "jockey": "Danny Gilligan",
           "trainer": "Gordon Elliott",
           "form": "211F7-",
           "last_run": "245",
@@ -7967,7 +7967,7 @@
       "region": "IRE",
       "status": "declared",
       "distance_f": "16.0",
-      "going": "Yielding",
+      "going": "Good To Yielding",
       "surface": "Turf",
       "race_class": "",
       "field_size": "7",
@@ -8058,9 +8058,9 @@
       "off_dt": "2026-12-29T11:40:00+00:00",
       "race_name": "Ballyduane Stud Maiden Hunters Chase",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "22.5",
-      "going": "Soft",
+      "going": "Soft To Heavy",
       "surface": "Turf",
       "race_class": "",
       "field_size": "13",
@@ -8217,12 +8217,12 @@
       "off_dt": "2026-12-29T12:15:00+00:00",
       "race_name": "Mr.Binman Novice Handicap Chase",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "22.5",
-      "going": "Soft",
+      "going": "Soft To Heavy",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "16",
+      "field_size": "15",
       "runners": [
         {
           "number": "1",
@@ -8302,7 +8302,7 @@
           "draw": "0"
         },
         {
-          "number": "8",
+          "number": "NR",
           "horse": "Aine's Lad",
           "jockey": "Ben Harvey",
           "trainer": "Matthew J Smith",
@@ -8368,7 +8368,7 @@
           "draw": "0"
         },
         {
-          "number": "14",
+          "number": "NR",
           "horse": "Warmer Days Ahead",
           "jockey": "Phillip Enright",
           "trainer": "Oliver McKiernan",
@@ -8401,9 +8401,9 @@
           "draw": "0"
         },
         {
-          "number": "R17",
+          "number": "17",
           "horse": "Kellys Corner",
-          "jockey": "",
+          "jockey": "Phillip Enright",
           "trainer": "Cian Collins",
           "form": "P45-80",
           "last_run": "23",
@@ -8442,12 +8442,12 @@
       "off_dt": "2026-12-29T12:50:00+00:00",
       "race_name": "McMahons Builders Providers Handicap Hurdle (Div I)",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "19.0",
       "going": "Soft To Heavy",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "17",
+      "field_size": "16",
       "runners": [
         {
           "number": "1",
@@ -8538,7 +8538,7 @@
           "draw": "0"
         },
         {
-          "number": "9",
+          "number": "NR",
           "horse": "Rio Doce",
           "jockey": "Ian Power",
           "trainer": "John Andrew Kinsella",
@@ -8678,7 +8678,7 @@
       "off_dt": "2026-12-29T13:25:00+00:00",
       "race_name": "McMahons Builders Providers Handicap Hurdle (Div II)",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "19.0",
       "going": "Soft To Heavy",
       "surface": "Turf",
@@ -8873,7 +8873,7 @@
           "draw": "0"
         },
         {
-          "number": "18",
+          "number": "NR",
           "horse": "Thehardandthewild",
           "jockey": "Benjamin P Kennedy(7)",
           "trainer": "Denis Hickey",
@@ -8884,9 +8884,9 @@
           "draw": "0"
         },
         {
-          "number": "R19",
+          "number": "19",
           "horse": "Ardera Gun",
-          "jockey": "",
+          "jockey": "Mr B T Stone(7)",
           "trainer": "Eoin Doyle",
           "form": "-U3241",
           "last_run": "42",
@@ -8903,12 +8903,12 @@
       "off_dt": "2026-12-29T14:00:00+00:00",
       "race_name": "QuinnBet Handicap Hurdle (Listed)",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "16.0",
       "going": "Soft To Heavy",
       "surface": "Turf",
       "race_class": "Class 1",
-      "field_size": "8",
+      "field_size": "7",
       "runners": [
         {
           "number": "1",
@@ -8922,7 +8922,7 @@
           "draw": "0"
         },
         {
-          "number": "2",
+          "number": "NR",
           "horse": "Hardy Stuff",
           "jockey": "Sam Ewing",
           "trainer": "Gordon Elliott",
@@ -9007,7 +9007,7 @@
       "off_dt": "2026-12-29T14:30:00+00:00",
       "race_name": "Irish Wire Products Rated Novice Hurdle",
       "region": "IRE",
-      "status": "declared",
+      "status": "result",
       "distance_f": "19.0",
       "going": "Soft To Heavy",
       "surface": "Turf",
@@ -9105,7 +9105,7 @@
       "going": "Soft To Heavy",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "14",
+      "field_size": "13",
       "runners": [
         {
           "number": "1",
@@ -9240,7 +9240,7 @@
           "draw": "0"
         },
         {
-          "number": "13",
+          "number": "NR",
           "horse": "Tomahawk Juke",
           "jockey": "Mr B T Stone(7)",
           "trainer": "Declan Queally",
@@ -9286,7 +9286,7 @@
       "going": "Soft To Heavy",
       "surface": "Turf",
       "race_class": "",
-      "field_size": "17",
+      "field_size": "16",
       "runners": [
         {
           "number": "1",
@@ -9410,7 +9410,7 @@
           "draw": "0"
         },
         {
-          "number": "12",
+          "number": "NR",
           "horse": "Menez Are",
           "jockey": "Sean O'Keeffe",
           "trainer": "Paul John Gilligan",
@@ -9481,6 +9481,1267 @@
   "tomorrow": {
     "date": "2026-12-30",
     "races": [
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "12:55",
+        "off_dt": "2026-12-30T12:55:00+00:00",
+        "race_name": "Prix De Giverny",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "9.5",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "16",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "Star Of Artaban",
+            "jockey": "Pierre Bazire",
+            "trainer": "J-V Toux",
+            "form": "111006",
+            "last_run": "22",
+            "age": "4",
+            "ofr": "86",
+            "draw": "16"
+          },
+          {
+            "number": "2",
+            "horse": "Boticelli",
+            "jockey": "Malone Favriaux",
+            "trainer": "M Rulec",
+            "form": "040910",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "84",
+            "draw": "14"
+          },
+          {
+            "number": "3",
+            "horse": "Olympic Goal",
+            "jockey": "Jerome Moutard",
+            "trainer": "F Monnier",
+            "form": "100-67",
+            "last_run": "28",
+            "age": "6",
+            "ofr": "83",
+            "draw": "2"
+          },
+          {
+            "number": "4",
+            "horse": "Fast Raaj",
+            "jockey": "Dorian Provost",
+            "trainer": "Y Barberot",
+            "form": "600686",
+            "last_run": "28",
+            "age": "8",
+            "ofr": "83",
+            "draw": "7"
+          },
+          {
+            "number": "5",
+            "horse": "Feve",
+            "jockey": "Hugo Boutin",
+            "trainer": "J Leroy",
+            "form": "540051",
+            "last_run": "18",
+            "age": "4",
+            "ofr": "82",
+            "draw": "13"
+          },
+          {
+            "number": "6",
+            "horse": "Tashanka",
+            "jockey": "Fabien Lefebvre",
+            "trainer": "Adrien Fouassier",
+            "form": "634610",
+            "last_run": "16",
+            "age": "5",
+            "ofr": "82",
+            "draw": "9"
+          },
+          {
+            "number": "7",
+            "horse": "Just Jim",
+            "jockey": "O Andigne",
+            "trainer": "Alain Couetil",
+            "form": "304632",
+            "last_run": "41",
+            "age": "5",
+            "ofr": "82",
+            "draw": "4"
+          },
+          {
+            "number": "8",
+            "horse": "Lavendin",
+            "jockey": "Anthony Crastus",
+            "trainer": "Adrien Fouassier",
+            "form": "577012",
+            "last_run": "18",
+            "age": "5",
+            "ofr": "80",
+            "draw": "8"
+          },
+          {
+            "number": "9",
+            "horse": "Abiat",
+            "jockey": "Hugo Lebouc",
+            "trainer": "M Rulec",
+            "form": "744050",
+            "last_run": "16",
+            "age": "5",
+            "ofr": "79",
+            "draw": "10"
+          },
+          {
+            "number": "10",
+            "horse": "Piquoiseau",
+            "jockey": "Stephane Pasquier",
+            "trainer": "D Artu",
+            "form": "900682",
+            "last_run": "41",
+            "age": "4",
+            "ofr": "79",
+            "draw": "12"
+          },
+          {
+            "number": "11",
+            "horse": "Guillerette",
+            "jockey": "Mme Ambre Molins",
+            "trainer": "Mme C Barande-Barbe",
+            "form": "100005",
+            "last_run": "16",
+            "age": "4",
+            "ofr": "77",
+            "draw": "6"
+          },
+          {
+            "number": "12",
+            "horse": "Her Christopher",
+            "jockey": "Leonard Plommee",
+            "trainer": "M Cesandri",
+            "form": "169124",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "77",
+            "draw": "11"
+          },
+          {
+            "number": "13",
+            "horse": "Almaromy",
+            "jockey": "Eddy Hardouin",
+            "trainer": "Davy Bonilla",
+            "form": "318355",
+            "last_run": "35",
+            "age": "4",
+            "ofr": "77",
+            "draw": "15"
+          },
+          {
+            "number": "14",
+            "horse": "Hermes Wood",
+            "jockey": "Theo Bachelot",
+            "trainer": "Carina Fey",
+            "form": "000140",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "77",
+            "draw": "3"
+          },
+          {
+            "number": "15",
+            "horse": "Memphis Tennessee",
+            "jockey": "Ludovic Boisseau",
+            "trainer": "Yoann Bonnefoy",
+            "form": "609713",
+            "last_run": "11",
+            "age": "5",
+            "ofr": "76",
+            "draw": "5"
+          },
+          {
+            "number": "16",
+            "horse": "Rocky Run",
+            "jockey": "Thomas Trullier",
+            "trainer": "N Perret",
+            "form": "302091",
+            "last_run": "18",
+            "age": "4",
+            "ofr": "76",
+            "draw": "1"
+          }
+        ]
+      },
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "1:30",
+        "off_dt": "2026-12-30T13:30:00+00:00",
+        "race_name": "Prix De L'hermeraie",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "12.5",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "13",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "Michel",
+            "jockey": "Mme Ambre Molins(3)",
+            "trainer": "C Lotoux",
+            "form": "638772",
+            "last_run": "13",
+            "age": "3",
+            "ofr": "60",
+            "draw": "9"
+          },
+          {
+            "number": "2",
+            "horse": "Sun Rocket",
+            "jockey": "Delphine Santiago(3)",
+            "trainer": "Alicja Karkosa",
+            "form": "75",
+            "last_run": "27",
+            "age": "3",
+            "ofr": "-",
+            "draw": "4"
+          },
+          {
+            "number": "3",
+            "horse": "Sanchuelo",
+            "jockey": "Leo Roussel",
+            "trainer": "C Lotoux",
+            "form": "9",
+            "last_run": "35",
+            "age": "3",
+            "ofr": "-",
+            "draw": "5"
+          },
+          {
+            "number": "4",
+            "horse": "Little Bob Story",
+            "jockey": "Hugo Lebouc",
+            "trainer": "Thibaut Richard",
+            "form": "8",
+            "last_run": "17",
+            "age": "3",
+            "ofr": "-",
+            "draw": "7"
+          },
+          {
+            "number": "5",
+            "horse": "Strike",
+            "jockey": "Costantino Carboni(6)",
+            "trainer": "Maurizio Guarnieri",
+            "form": "0",
+            "last_run": "19",
+            "age": "3",
+            "ofr": "-",
+            "draw": "11"
+          },
+          {
+            "number": "6",
+            "horse": "Zoar",
+            "jockey": "Bolot Kalysbek Uulu",
+            "trainer": "Alicja Karkosa",
+            "form": "630530",
+            "last_run": "103",
+            "age": "3",
+            "ofr": "77",
+            "draw": "3"
+          },
+          {
+            "number": "7",
+            "horse": "Sainte Marthe",
+            "jockey": "Thomas Trullier",
+            "trainer": "N Clement & F Hermans",
+            "form": "434",
+            "last_run": "27",
+            "age": "3",
+            "ofr": "72",
+            "draw": "10"
+          },
+          {
+            "number": "8",
+            "horse": "Nitro Precieuse",
+            "jockey": "Pierre Remoue",
+            "trainer": "Mme M Desvaux",
+            "form": "42",
+            "last_run": "50",
+            "age": "3",
+            "ofr": "-",
+            "draw": "12"
+          },
+          {
+            "number": "9",
+            "horse": "The Little Swan",
+            "jockey": "Stephane Pasquier",
+            "trainer": "S Wattel",
+            "form": "624962",
+            "last_run": "153",
+            "age": "3",
+            "ofr": "78",
+            "draw": "8"
+          },
+          {
+            "number": "10",
+            "horse": "Oceanfront",
+            "jockey": "Jerome Claudic",
+            "trainer": "J Tastayre",
+            "form": "PP",
+            "last_run": "",
+            "age": "3",
+            "ofr": "-",
+            "draw": "1"
+          },
+          {
+            "number": "11",
+            "horse": "Netillo Du Fenoir",
+            "jockey": "Maxence Marquette",
+            "trainer": "F Bellemere",
+            "form": "PP",
+            "last_run": "",
+            "age": "3",
+            "ofr": "-",
+            "draw": "6"
+          },
+          {
+            "number": "12",
+            "horse": "Lord Gordon",
+            "jockey": "Eddy Hardouin",
+            "trainer": "J Tastayre",
+            "form": "",
+            "last_run": "",
+            "age": "3",
+            "ofr": "-",
+            "draw": "13"
+          },
+          {
+            "number": "13",
+            "horse": "Teo's Venus Cen",
+            "jockey": "Malone Favriaux",
+            "trainer": "F Bellemere",
+            "form": "",
+            "last_run": "",
+            "age": "3",
+            "ofr": "-",
+            "draw": "2"
+          }
+        ]
+      },
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "2:05",
+        "off_dt": "2026-12-30T14:05:00+00:00",
+        "race_name": "Prix De La Pommeraie",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "7.0",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "8",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "No Mercy",
+            "jockey": "Adrian Le Lay Martin(8)",
+            "trainer": "Francis-Henri Graffard",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "7"
+          },
+          {
+            "number": "2",
+            "horse": "Cape Byron",
+            "jockey": "Hugo Journiac",
+            "trainer": "Gavin Hernon",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "1"
+          },
+          {
+            "number": "3",
+            "horse": "Mavryx",
+            "jockey": "Anthony Crastus",
+            "trainer": "Mme A Wattel",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "4"
+          },
+          {
+            "number": "4",
+            "horse": "Vertigo",
+            "jockey": "Guillaume Trolley De Prevaux",
+            "trainer": "Mme J Soudan",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "5"
+          },
+          {
+            "number": "5",
+            "horse": "Kintaro",
+            "jockey": "Christopher Grosbois",
+            "trainer": "Pierre Menard",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "3"
+          },
+          {
+            "number": "6",
+            "horse": "Artos",
+            "jockey": "Malone Favriaux",
+            "trainer": "M Rulec",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "6"
+          },
+          {
+            "number": "7",
+            "horse": "Kimaway",
+            "jockey": "Theo Bachelot",
+            "trainer": "S Wattel",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "8"
+          },
+          {
+            "number": "8",
+            "horse": "Invincible Spel",
+            "jockey": "Stephane Pasquier",
+            "trainer": "Gianluca Bietolini",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "2"
+          }
+        ]
+      },
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "2:40",
+        "off_dt": "2026-12-30T14:40:00+00:00",
+        "race_name": "Prix De La Ceriseraie",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "7.0",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "11",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "Durga",
+            "jockey": "Frida Valle Skar(3)",
+            "trainer": "C & Y Lerner",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "8"
+          },
+          {
+            "number": "2",
+            "horse": "Alpaga",
+            "jockey": "Eddy Hardouin",
+            "trainer": "F Chappet",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "11"
+          },
+          {
+            "number": "3",
+            "horse": "Sandaga",
+            "jockey": "Anthony Crastus",
+            "trainer": "M Delcher Sanchez",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "5"
+          },
+          {
+            "number": "4",
+            "horse": "Celice",
+            "jockey": "Arthur Vilchien(6)",
+            "trainer": "S Wattel",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "7"
+          },
+          {
+            "number": "5",
+            "horse": "Colonel's Bling",
+            "jockey": "Rosario Mangione",
+            "trainer": "Alessandro Botti",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "4"
+          },
+          {
+            "number": "6",
+            "horse": "Quarazain",
+            "jockey": "Ebbe Verhestraeten",
+            "trainer": "Amy Murphy",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "6"
+          },
+          {
+            "number": "7",
+            "horse": "Chobe River",
+            "jockey": "Christopher Grosbois",
+            "trainer": "Pierre Menard",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "9"
+          },
+          {
+            "number": "8",
+            "horse": "Alpazora",
+            "jockey": "Adrian Le Lay Martin(8)",
+            "trainer": "Francis-Henri Graffard",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "10"
+          },
+          {
+            "number": "9",
+            "horse": "Sakura Belle",
+            "jockey": "Thore Hammer Hansen",
+            "trainer": "Henk Grewe",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "3"
+          },
+          {
+            "number": "10",
+            "horse": "Loona",
+            "jockey": "Theo Bachelot",
+            "trainer": "S Wattel",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "1"
+          },
+          {
+            "number": "11",
+            "horse": "Tutto Bene",
+            "jockey": "Jerome Moutard",
+            "trainer": "F Chappet",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "2"
+          }
+        ]
+      },
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "3:15",
+        "off_dt": "2026-12-30T15:15:00+00:00",
+        "race_name": "Prix De La Pierre Aux Fees",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "7.5",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "14",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "Divo Two Times",
+            "jockey": "Thore Hammer Hansen",
+            "trainer": "Jean-Pierre Carvalho",
+            "form": "731182",
+            "last_run": "22",
+            "age": "2",
+            "ofr": "76",
+            "draw": "10"
+          },
+          {
+            "number": "2",
+            "horse": "Lovely Warrior",
+            "jockey": "Stephane Pasquier",
+            "trainer": "P Cottier",
+            "form": "681331",
+            "last_run": "24",
+            "age": "2",
+            "ofr": "83",
+            "draw": "11"
+          },
+          {
+            "number": "3",
+            "horse": "Pins And Needle",
+            "jockey": "Mme Ambre Molins(3)",
+            "trainer": "Francois Monfort",
+            "form": "79",
+            "last_run": "22",
+            "age": "2",
+            "ofr": "-",
+            "draw": "14"
+          },
+          {
+            "number": "4",
+            "horse": "Manuia",
+            "jockey": "Jerome Moutard",
+            "trainer": "Yoann Bonnefoy",
+            "form": "65",
+            "last_run": "15",
+            "age": "2",
+            "ofr": "-",
+            "draw": "12"
+          },
+          {
+            "number": "5",
+            "horse": "Passione",
+            "jockey": "Eddy Hardouin",
+            "trainer": "M Rulec",
+            "form": "7",
+            "last_run": "34",
+            "age": "2",
+            "ofr": "-",
+            "draw": "7"
+          },
+          {
+            "number": "6",
+            "horse": "Zakron",
+            "jockey": "Theo Bachelot",
+            "trainer": "Alessandro Botti",
+            "form": "",
+            "last_run": "",
+            "age": "2",
+            "ofr": "-",
+            "draw": "8"
+          },
+          {
+            "number": "7",
+            "horse": "Yes Or No",
+            "jockey": "Anthony Crastus",
+            "trainer": "Francois Monfort",
+            "form": "45",
+            "last_run": "22",
+            "age": "2",
+            "ofr": "-",
+            "draw": "1"
+          },
+          {
+            "number": "8",
+            "horse": "Zvetbac",
+            "jockey": "Dorian Provost",
+            "trainer": "M Seror",
+            "form": "9",
+            "last_run": "20",
+            "age": "2",
+            "ofr": "-",
+            "draw": "13"
+          },
+          {
+            "number": "9",
+            "horse": "Ponte Azzurra",
+            "jockey": "Cesar Belmont",
+            "trainer": "M Blancpain",
+            "form": "97",
+            "last_run": "18",
+            "age": "2",
+            "ofr": "-",
+            "draw": "2"
+          },
+          {
+            "number": "10",
+            "horse": "Miss Retro",
+            "jockey": "Thomas Trullier",
+            "trainer": "Yoann Bonnefoy",
+            "form": "977",
+            "last_run": "15",
+            "age": "2",
+            "ofr": "64",
+            "draw": "4"
+          },
+          {
+            "number": "11",
+            "horse": "Marybay Fal",
+            "jockey": "Malone Favriaux",
+            "trainer": "P Decouz",
+            "form": "664",
+            "last_run": "18",
+            "age": "2",
+            "ofr": "73",
+            "draw": "5"
+          },
+          {
+            "number": "12",
+            "horse": "Ileola",
+            "jockey": "Jerome Claudic",
+            "trainer": "Mme Helene Mennessier Martinez",
+            "form": "69",
+            "last_run": "143",
+            "age": "2",
+            "ofr": "-",
+            "draw": "3"
+          },
+          {
+            "number": "13",
+            "horse": "Hermes Du Haut",
+            "jockey": "Rosario Mangione",
+            "trainer": "M Brasme",
+            "form": "480777",
+            "last_run": "9",
+            "age": "2",
+            "ofr": "62",
+            "draw": "6"
+          },
+          {
+            "number": "14",
+            "horse": "Iloveyoumiamor",
+            "jockey": "Ludovic Boisseau",
+            "trainer": "Mme Victoria Head",
+            "form": "04950",
+            "last_run": "35",
+            "age": "2",
+            "ofr": "69",
+            "draw": "9"
+          }
+        ]
+      },
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "3:50",
+        "off_dt": "2026-12-30T15:50:00+00:00",
+        "race_name": "Prix Du Pont Japonais",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "9.5",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "12",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "Moon Rider",
+            "jockey": "Mme Camille Collet-Vidal(6)",
+            "trainer": "Robert Collet",
+            "form": "109990",
+            "last_run": "16",
+            "age": "6",
+            "ofr": "63",
+            "draw": "8"
+          },
+          {
+            "number": "2",
+            "horse": "Fly Half",
+            "jockey": "Theo Bachelot",
+            "trainer": "P Adda",
+            "form": "833360",
+            "last_run": "16",
+            "age": "4",
+            "ofr": "63",
+            "draw": "4"
+          },
+          {
+            "number": "3",
+            "horse": "Kievsky",
+            "jockey": "Eddy Hardouin",
+            "trainer": "Mme G Gadbled",
+            "form": "203603",
+            "last_run": "8",
+            "age": "6",
+            "ofr": "60",
+            "draw": "2"
+          },
+          {
+            "number": "4",
+            "horse": "Nootka Bay",
+            "jockey": "Ludovic Boisseau",
+            "trainer": "S Jesus",
+            "form": "670806",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "58",
+            "draw": "5"
+          },
+          {
+            "number": "5",
+            "horse": "Timea",
+            "jockey": "Mme Laura Poggionovo(3)",
+            "trainer": "S Gouyette",
+            "form": "338302",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "58",
+            "draw": "1"
+          },
+          {
+            "number": "6",
+            "horse": "Neuschwanstein",
+            "jockey": "Jerome Moutard",
+            "trainer": "Mme V Dissaux",
+            "form": "204444",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "57",
+            "draw": "10"
+          },
+          {
+            "number": "7",
+            "horse": "Wardama",
+            "jockey": "Axel Baron",
+            "trainer": "A Baron",
+            "form": "485669",
+            "last_run": "28",
+            "age": "8",
+            "ofr": "56",
+            "draw": "12"
+          },
+          {
+            "number": "8",
+            "horse": "Vesco",
+            "jockey": "Rosario Mangione",
+            "trainer": "L Guilloux",
+            "form": "866886",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "53",
+            "draw": "7"
+          },
+          {
+            "number": "9",
+            "horse": "Polminhac",
+            "jockey": "Arthur Vilchien",
+            "trainer": "S Cerulis",
+            "form": "351067",
+            "last_run": "28",
+            "age": "7",
+            "ofr": "53",
+            "draw": "11"
+          },
+          {
+            "number": "10",
+            "horse": "Twarab",
+            "jockey": "Hugo Lebouc",
+            "trainer": "F Monnier",
+            "form": "008005",
+            "last_run": "20",
+            "age": "4",
+            "ofr": "52",
+            "draw": "9"
+          },
+          {
+            "number": "11",
+            "horse": "Great Charlie",
+            "jockey": "Thomas Trullier",
+            "trainer": "J Bourgeais",
+            "form": "056535",
+            "last_run": "28",
+            "age": "8",
+            "ofr": "47",
+            "draw": "13"
+          },
+          {
+            "number": "12",
+            "horse": "Vitesse",
+            "jockey": "Frida Valle Skar(3)",
+            "trainer": "A Montauban Van Swijndregt",
+            "form": "700000",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "46",
+            "draw": "3"
+          },
+          {
+            "number": "NR",
+            "horse": "Seven Timer",
+            "jockey": "",
+            "trainer": "S Cerulis",
+            "form": "070106",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "40",
+            "draw": "6"
+          }
+        ]
+      },
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "4:25",
+        "off_dt": "2026-12-30T16:25:00+00:00",
+        "race_name": "Prix Du Jardin D'eau",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "9.5",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "14",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "Cosmo Beau",
+            "jockey": "Dorian Provost",
+            "trainer": "Louis Bernhardt",
+            "form": "671111",
+            "last_run": "30",
+            "age": "6",
+            "ofr": "68",
+            "draw": "4"
+          },
+          {
+            "number": "2",
+            "horse": "Mia Julia",
+            "jockey": "Jerome Moutard",
+            "trainer": "Thibault Speicher",
+            "form": "-44522",
+            "last_run": "20",
+            "age": "4",
+            "ofr": "68",
+            "draw": "12"
+          },
+          {
+            "number": "3",
+            "horse": "Jack O'Boy",
+            "jockey": "Delphine Santiago(3)",
+            "trainer": "S Jesus",
+            "form": "000016",
+            "last_run": "28",
+            "age": "9",
+            "ofr": "68",
+            "draw": "11"
+          },
+          {
+            "number": "4",
+            "horse": "Bluff",
+            "jockey": "Mme Axelle Duquesnoy(8)",
+            "trainer": "C Boutin",
+            "form": "732120",
+            "last_run": "17",
+            "age": "6",
+            "ofr": "67",
+            "draw": "7"
+          },
+          {
+            "number": "5",
+            "horse": "Beetlejuice",
+            "jockey": "Mme Ambre Molins(3)",
+            "trainer": "Louis Baudron",
+            "form": "602000",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "67",
+            "draw": "6"
+          },
+          {
+            "number": "6",
+            "horse": "Hamilton",
+            "jockey": "Frida Valle Skar(3)",
+            "trainer": "P Adda",
+            "form": "000583",
+            "last_run": "20",
+            "age": "6",
+            "ofr": "67",
+            "draw": "5"
+          },
+          {
+            "number": "7",
+            "horse": "Bella Memoria",
+            "jockey": "Ludovic Boisseau",
+            "trainer": "A Montauban Van Swijndregt",
+            "form": "004500",
+            "last_run": "9",
+            "age": "4",
+            "ofr": "67",
+            "draw": "9"
+          },
+          {
+            "number": "8",
+            "horse": "Benimaru",
+            "jockey": "Malone Favriaux",
+            "trainer": "Mme Stephanie Penot",
+            "form": "808231",
+            "last_run": "20",
+            "age": "5",
+            "ofr": "66",
+            "draw": "14"
+          },
+          {
+            "number": "9",
+            "horse": "Dorianello",
+            "jockey": "Hugo Boutin",
+            "trainer": "C Boutin",
+            "form": "352038",
+            "last_run": "16",
+            "age": "6",
+            "ofr": "65",
+            "draw": "2"
+          },
+          {
+            "number": "10",
+            "horse": "Atanasio",
+            "jockey": "Hugo Lebouc",
+            "trainer": "J Boisnard",
+            "form": "307528",
+            "last_run": "28",
+            "age": "7",
+            "ofr": "64",
+            "draw": "8"
+          },
+          {
+            "number": "11",
+            "horse": "Kalafa",
+            "jockey": "Theo Bachelot",
+            "trainer": "L Gadbin",
+            "form": "140207",
+            "last_run": "34",
+            "age": "4",
+            "ofr": "64",
+            "draw": "10"
+          },
+          {
+            "number": "12",
+            "horse": "Jaguare Precieuse",
+            "jockey": "Pierre Remoue",
+            "trainer": "Mme M Desvaux",
+            "form": "700303",
+            "last_run": "9",
+            "age": "7",
+            "ofr": "64",
+            "draw": "13"
+          },
+          {
+            "number": "13",
+            "horse": "Bramans",
+            "jockey": "Stephane Pasquier",
+            "trainer": "H-A Pantall",
+            "form": "006803",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "64",
+            "draw": "3"
+          },
+          {
+            "number": "14",
+            "horse": "Septimus",
+            "jockey": "Cesar Belmont",
+            "trainer": "M Nigge",
+            "form": "053243",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "64",
+            "draw": "1"
+          }
+        ]
+      },
+      {
+        "course": "Deauville",
+        "date": "2026-12-30",
+        "off_time": "5:00",
+        "off_dt": "2026-12-30T17:00:00+00:00",
+        "race_name": "Prix De L'atelier Des Nympheas",
+        "region": "FR",
+        "status": "declared",
+        "distance_f": "9.5",
+        "going": "",
+        "surface": "AW",
+        "race_class": "",
+        "field_size": "14",
+        "runners": [
+          {
+            "number": "1",
+            "horse": "Effira",
+            "jockey": "Mme Ambre Molins(3)",
+            "trainer": "C Lotoux",
+            "form": "369001",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "75",
+            "draw": "14"
+          },
+          {
+            "number": "2",
+            "horse": "Sommerblau",
+            "jockey": "Axel Baron",
+            "trainer": "A Baron",
+            "form": "593028",
+            "last_run": "18",
+            "age": "4",
+            "ofr": "75",
+            "draw": "7"
+          },
+          {
+            "number": "3",
+            "horse": "Marques",
+            "jockey": "Stephane Pasquier",
+            "trainer": "L Blanchet",
+            "form": "624231",
+            "last_run": "20",
+            "age": "4",
+            "ofr": "74",
+            "draw": "13"
+          },
+          {
+            "number": "4",
+            "horse": "Have Dancer",
+            "jockey": "Maxence Marquette",
+            "trainer": "Gerald Mosse",
+            "form": "730-07",
+            "last_run": "41",
+            "age": "9",
+            "ofr": "74",
+            "draw": "6"
+          },
+          {
+            "number": "5",
+            "horse": "Baby Hartwood",
+            "jockey": "Ludovic Boisseau",
+            "trainer": "Mme V Dissaux",
+            "form": "729750",
+            "last_run": "28",
+            "age": "4",
+            "ofr": "73",
+            "draw": "3"
+          },
+          {
+            "number": "6",
+            "horse": "Goway",
+            "jockey": "Thomas Trullier",
+            "trainer": "Louis Bernhardt",
+            "form": "793022",
+            "last_run": "24",
+            "age": "5",
+            "ofr": "71",
+            "draw": "2"
+          },
+          {
+            "number": "7",
+            "horse": "Coronado",
+            "jockey": "Leo Roussel",
+            "trainer": "G Pannier",
+            "form": "513013",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "71",
+            "draw": "5"
+          },
+          {
+            "number": "8",
+            "horse": "Drimys",
+            "jockey": "Rosario Mangione",
+            "trainer": "L Guilloux",
+            "form": "040283",
+            "last_run": "18",
+            "age": "6",
+            "ofr": "71",
+            "draw": "10"
+          },
+          {
+            "number": "9",
+            "horse": "Simancas",
+            "jockey": "Malone Favriaux",
+            "trainer": "Nicolas Guilbert",
+            "form": "219707",
+            "last_run": "28",
+            "age": "6",
+            "ofr": "69",
+            "draw": "11"
+          },
+          {
+            "number": "10",
+            "horse": "Cedrus",
+            "jockey": "Frida Valle Skar(3)",
+            "trainer": "Louis Bernhardt",
+            "form": "216084",
+            "last_run": "24",
+            "age": "5",
+            "ofr": "69",
+            "draw": "1"
+          },
+          {
+            "number": "11",
+            "horse": "Dari River",
+            "jockey": "Dorian Provost",
+            "trainer": "Y Barberot",
+            "form": "888442",
+            "last_run": "28",
+            "age": "5",
+            "ofr": "69",
+            "draw": "4"
+          },
+          {
+            "number": "12",
+            "horse": "Balakovna",
+            "jockey": "Jerome Claudic",
+            "trainer": "C Lotoux",
+            "form": "424126",
+            "last_run": "25",
+            "age": "6",
+            "ofr": "69",
+            "draw": "8"
+          },
+          {
+            "number": "13",
+            "horse": "Mohyra",
+            "jockey": "Hugo Lebouc",
+            "trainer": "F Monnier",
+            "form": "180647",
+            "last_run": "22",
+            "age": "4",
+            "ofr": "69",
+            "draw": "9"
+          },
+          {
+            "number": "14",
+            "horse": "Princesse Blonde",
+            "jockey": "Jerome Moutard",
+            "trainer": "Mme J Le Stang",
+            "form": "521538",
+            "last_run": "28",
+            "age": "6",
+            "ofr": "68",
+            "draw": "12"
+          }
+        ]
+      },
       {
         "course": "Haydock",
         "date": "2026-12-30",
