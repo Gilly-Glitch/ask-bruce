@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T17:22:41Z",
+  "fetchedAt": "2026-12-30T21:47:56Z",
   "date": "2026-12-30",
   "races": [
     {
@@ -2579,7 +2579,7 @@
       "off_dt": "2026-12-30T17:25:00+00:00",
       "race_name": "ARC AW Horse Of The Month Bonus Handicap (Div I)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "7.0",
       "going": "Standard",
       "surface": "AW",
@@ -2705,7 +2705,7 @@
       "off_dt": "2026-12-30T17:55:00+00:00",
       "race_name": "ARC AW Horse Of The Month Bonus Handicap (Div II)",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "7.0",
       "going": "Standard",
       "surface": "AW",
@@ -2831,7 +2831,7 @@
       "off_dt": "2026-12-30T18:25:00+00:00",
       "race_name": "ARC AW Bonus Is One Of A Kind Handicap",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "8.0",
       "going": "Standard",
       "surface": "AW",
@@ -2924,7 +2924,7 @@
       "off_dt": "2026-12-30T18:55:00+00:00",
       "race_name": "Midnite It's Actually Pretty Good Handicap",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "6.0",
       "going": "Standard",
       "surface": "AW",
@@ -3083,7 +3083,7 @@
       "off_dt": "2026-12-30T19:25:00+00:00",
       "race_name": "Midnite: Built For 2026 Not 2006 Handicap",
       "region": "GB",
-      "status": "declared",
+      "status": "result",
       "distance_f": "6.0",
       "going": "Standard",
       "surface": "AW",
@@ -6050,7 +6050,7 @@
         "going": "Soft",
         "surface": "Turf",
         "race_class": "Class 4",
-        "field_size": "7",
+        "field_size": "6",
         "runners": [
           {
             "number": "1",
@@ -6108,7 +6108,7 @@
             "draw": "0"
           },
           {
-            "number": "6",
+            "number": "NR",
             "horse": "Eddie The Gray",
             "jockey": "Ned Fox(3)",
             "trainer": "Venetia Williams",
@@ -6938,10 +6938,10 @@
         "going": "Good To Soft",
         "surface": "Turf",
         "race_class": "Class 4",
-        "field_size": "10",
+        "field_size": "9",
         "runners": [
           {
-            "number": "1",
+            "number": "NR",
             "horse": "Mon Champion",
             "jockey": "Jay Tidball",
             "trainer": "Paul Nicholls",
