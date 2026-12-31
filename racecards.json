@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T17:35:34Z",
+  "fetchedAt": "2026-12-31T21:42:54Z",
   "date": "2026-12-31",
   "races": [
     {
@@ -7558,7 +7558,7 @@
         "going": "Good",
         "surface": "Turf",
         "race_class": "Class 1",
-        "field_size": "16",
+        "field_size": "15",
         "runners": [
           {
             "number": "1",
@@ -7594,7 +7594,7 @@
             "draw": "0"
           },
           {
-            "number": "4",
+            "number": "NR",
             "horse": "Golden Henry",
             "jockey": "Nico de Boinville",
             "trainer": "Nicky Henderson",
